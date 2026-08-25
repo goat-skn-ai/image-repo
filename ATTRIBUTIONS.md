@@ -12,4 +12,12 @@
 | `05_hitl_interrupt_resume_flow.svg` | 교안용 재구성 도식 | [LangGraph Interrupts](https://docs.langchain.com/oss/python/langgraph/interrupts), [Checkpointers](https://docs.langchain.com/oss/python/langgraph/checkpointers)를 바탕으로 제작 |
 | `06_custom_state_flow.svg` | 교안용 재구성 도식 | [LangGraph Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api)를 바탕으로 제작 |
 
+## 08_llm/14_lm_evaluation
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_llm_eval/binary_confusion_matrix.svg` | 교안용 재구성 도식 | [scikit-learn Confusion Matrix 예제](https://scikit-learn.org/stable/auto_examples/model_selection/plot_confusion_matrix.html)의 실제·예측 축과 이진 분류 용어를 현재 교안의 TP=3, FP=1, FN=2, TN=4 예제에 맞게 재구성 |
+| `02_lm_eval_harness/lm_eval_task_pipeline.svg` | 교안용 재구성 도식 | [lm-evaluation-harness Task Guide](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/task_guide.md), [Command-Line Interface](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/interface.md)의 task·request·filter·metric·sample 흐름을 바탕으로 제작 |
+| `05_ragas/ragas_metric_input_map.svg` | 교안용 재구성 도식 | [RAGAS Metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/), [Faithfulness 공식 설명](https://github.com/vibrantlabsai/ragas/blob/main/docs/concepts/metrics/available_metrics/faithfulness.md), [RAGAS 원 논문](https://aclanthology.org/2024.eacl-demo.16/)을 바탕으로 현재 collections API의 입력 계약에 맞게 제작 |
+
 공식 이미지와 상표의 권리는 각 원저작자에게 있다. 공식 문서를 바탕으로 제작한 교안용 도식은 해당 개념을 수업 코드 흐름에 맞게 재구성한 자료이다.

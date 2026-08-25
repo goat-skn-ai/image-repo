@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="850" viewBox="0 0 1440 850" role="img" aria-labelledby="title desc">
+  <title id="title">이진 혼동행렬에서 Accuracy, Precision, Recall, F1 읽기</title>
+  <desc id="desc">실제 양성과 음성을 행으로, 예측 양성과 음성을 열로 배치한 혼동행렬이다. TP 3, FN 2, FP 1, TN 4를 사용해 Accuracy 0.7, Precision 0.75, Recall 0.6, F1 0.667의 분모와 의미를 보여 준다.</desc>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#EA580C"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .subtitle { font: 400 18px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #475569; }
+      .axis { font: 700 22px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #1E293B; }
+      .cell-title { font: 700 25px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .cell-value { font: 800 44px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .body { font: 400 17px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #475569; }
+      .metric { font: 700 19px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .formula { font: 600 17px ui-monospace,SFMono-Regular,Menlo,monospace; fill: #334155; }
+      .small { font: 400 15px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="850" fill="#F8FAFC"/>
+  <text x="62" y="62" class="title">이진 혼동행렬: 같은 네 값도 지표마다 다르게 묶어 읽는다</text>
+  <text x="62" y="96" class="subtitle">행은 실제 정답, 열은 모델의 예측이다. 양성은 이번 과업에서 찾아야 하는 대상이다.</text>
+
+  <g filter="url(#shadow)">
+    <rect x="92" y="176" width="710" height="500" rx="24" fill="#FFFFFF"/>
+  </g>
+
+  <text x="497" y="150" text-anchor="middle" class="axis">예측</text>
+  <text x="392" y="213" text-anchor="middle" class="axis">양성(+)</text>
+  <text x="642" y="213" text-anchor="middle" class="axis">음성(-)</text>
+  <text x="122" y="427" transform="rotate(-90 122 427)" text-anchor="middle" class="axis">실제</text>
+  <text x="214" y="335" text-anchor="middle" class="axis">양성(+)</text>
+  <text x="214" y="545" text-anchor="middle" class="axis">음성(-)</text>
+
+  <rect x="282" y="238" width="220" height="180" rx="18" fill="#DCFCE7" stroke="#16A34A" stroke-width="3"/>
+  <text x="392" y="282" text-anchor="middle" class="cell-title">TP</text>
+  <text x="392" y="342" text-anchor="middle" class="cell-value">3</text>
+  <text x="392" y="386" text-anchor="middle" class="body">양성을 양성으로 맞힘</text>
+
+  <rect x="532" y="238" width="220" height="180" rx="18" fill="#FFEDD5" stroke="#EA580C" stroke-width="3"/>
+  <text x="642" y="282" text-anchor="middle" class="cell-title">FN</text>
+  <text x="642" y="342" text-anchor="middle" class="cell-value">2</text>
+  <text x="642" y="386" text-anchor="middle" class="body">양성을 놓침</text>
+
+  <rect x="282" y="448" width="220" height="180" rx="18" fill="#FEE2E2" stroke="#DC2626" stroke-width="3"/>
+  <text x="392" y="492" text-anchor="middle" class="cell-title">FP</text>
+  <text x="392" y="552" text-anchor="middle" class="cell-value">1</text>
+  <text x="392" y="596" text-anchor="middle" class="body">음성을 양성으로 오판</text>
+
+  <rect x="532" y="448" width="220" height="180" rx="18" fill="#DBEAFE" stroke="#2563EB" stroke-width="3"/>
+  <text x="642" y="492" text-anchor="middle" class="cell-title">TN</text>
+  <text x="642" y="552" text-anchor="middle" class="cell-value">4</text>
+  <text x="642" y="596" text-anchor="middle" class="body">음성을 음성으로 맞힘</text>
+
+  <rect x="276" y="232" width="232" height="402" rx="22" stroke="#2563EB" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+  <rect x="276" y="232" width="482" height="192" rx="22" stroke="#EA580C" stroke-width="4" stroke-dasharray="8 7" fill="none"/>
+  <text x="392" y="665" text-anchor="middle" class="small" fill="#2563EB">예측 양성 열: TP + FP = 4</text>
+  <text x="520" y="439" class="small" fill="#EA580C">실제 양성 행: TP + FN = 5</text>
+
+  <g filter="url(#shadow)">
+    <rect x="850" y="176" width="526" height="500" rx="24" fill="#FFFFFF"/>
+  </g>
+  <text x="884" y="220" class="axis">지표가 묻는 질문</text>
+
+  <rect x="882" y="246" width="462" height="86" rx="14" fill="#F1F5F9"/>
+  <text x="902" y="277" class="metric">Accuracy = 0.700</text>
+  <text x="902" y="306" class="formula">(TP + TN) / 전체 = 7 / 10</text>
+
+  <rect x="882" y="350" width="462" height="86" rx="14" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="902" y="381" class="metric">Precision = 0.750</text>
+  <text x="902" y="410" class="formula">TP / (TP + FP) = 3 / 4</text>
+  <path d="M882 393 H816 C790 393 780 440 765 520" stroke="#2563EB" stroke-width="3" fill="none" marker-end="url(#arrow-blue)"/>
+
+  <rect x="882" y="454" width="462" height="86" rx="14" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="902" y="485" class="metric">Recall = 0.600</text>
+  <text x="902" y="514" class="formula">TP / (TP + FN) = 3 / 5</text>
+  <path d="M882 497 H820 C792 497 792 347 766 328" stroke="#EA580C" stroke-width="3" fill="none" marker-end="url(#arrow-orange)"/>
+
+  <rect x="882" y="558" width="462" height="86" rx="14" fill="#F5F3FF" stroke="#C4B5FD"/>
+  <text x="902" y="589" class="metric">F1 = 0.667</text>
+  <text x="902" y="618" class="formula">2 × Precision × Recall / (Precision + Recall)</text>
+
+  <rect x="92" y="720" width="1284" height="82" rx="18" fill="#0F172A"/>
+  <text x="122" y="754" class="metric" fill="#FFFFFF">읽는 순서</text>
+  <text x="122" y="782" class="body" fill="#CBD5E1">① 양성의 의미를 정한다 → ② 오류가 FP인지 FN인지 센다 → ③ 업무에서 더 치명적인 오류에 맞춰 Precision과 Recall을 선택한다.</text>
+</svg>

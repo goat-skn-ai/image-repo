@@ -36,6 +36,21 @@
       "path": "08_llm/08_langgraph/01_langgraph_basics/langgraph_official_agent_loop.png",
       "sha256": "3b55a7cb52d55a50531d158158f98325aeff1d7d5a5cc26f23653ba3465e25a3",
       "bytes": 22722
+    },
+    {
+      "path": "08_llm/14_lm_evaluation/01_llm_eval/binary_confusion_matrix.svg",
+      "sha256": "d8a4eb70831778d33e79cb17782e4ef5a6c8cd99b28068c7f8d3efe5d43a7509",
+      "bytes": 6522
+    },
+    {
+      "path": "08_llm/14_lm_evaluation/02_lm_eval_harness/lm_eval_task_pipeline.svg",
+      "sha256": "1835b90e913ea2649cb8c5b465a33ebbeedf263974a960c60e2af4cc67a2adfe",
+      "bytes": 7088
+    },
+    {
+      "path": "08_llm/14_lm_evaluation/05_ragas/ragas_metric_input_map.svg",
+      "sha256": "884754a4ed746774bd1add4f2ef5c962bab39aad7d6429ca6de47aac7a66eb36",
+      "bytes": 7913
     }
   ]
 }

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">RAGAS 네 지표의 입력과 실패 위치</title>
+  <desc id="desc">사용자 질문, 검색 문맥, 생성 답변, 기준 답을 RAGAS의 Faithfulness, Answer Relevancy, Context Precision, Context Recall에 연결한다. 각 지표가 생성과 검색 중 어느 실패를 가리키는지 보여 준다.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#475569"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+    <style>
+      .title { font: 700 34px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .subtitle { font: 400 18px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #475569; }
+      .lane { font: 700 17px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; letter-spacing: 1px; }
+      .box-title { font: 700 20px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #0F172A; }
+      .body { font: 400 16px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #475569; }
+      .code { font: 600 14px ui-monospace,SFMono-Regular,Menlo,monospace; fill: #334155; }
+      .metric-title { font: 700 22px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #FFFFFF; }
+      .metric-body { font: 400 15px -apple-system,BlinkMacSystemFont,'Noto Sans KR',sans-serif; fill: #E2E8F0; }
+      .metric-code { font: 600 13px ui-monospace,SFMono-Regular,Menlo,monospace; fill: #DBEAFE; }
+      .edge { stroke: #475569; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="900" fill="#F8FAFC"/>
+  <text x="62" y="62" class="title">RAGAS: 하나의 RAG 답변을 검색과 생성의 네 질문으로 나눈다</text>
+  <text x="62" y="96" class="subtitle">점수 하나로 끝내지 않고, 어떤 입력끼리 비교하는 지표인지 먼저 읽는다.</text>
+
+  <rect x="48" y="132" width="1504" height="258" rx="22" fill="#E8EEF7"/>
+  <text x="72" y="166" class="lane" fill="#315B8A">실제 RAG 실행 레코드</text>
+
+  <g filter="url(#shadow)">
+    <rect x="78" y="205" width="260" height="116" rx="17" fill="#FFFFFF" stroke="#60A5FA" stroke-width="2"/>
+    <text x="100" y="242" class="box-title">질문</text>
+    <text x="100" y="274" class="code">user_input: str</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="402" y="205" width="260" height="116" rx="17" fill="#FFFFFF"/>
+    <text x="424" y="242" class="box-title">Retriever</text>
+    <text x="424" y="274" class="body">질문과 가까운 chunk 검색</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="726" y="195" width="302" height="136" rx="17" fill="#FFFFFF" stroke="#34D399" stroke-width="2"/>
+    <text x="748" y="232" class="box-title">검색 문맥</text>
+    <text x="748" y="264" class="code">retrieved_contexts: list[str]</text>
+    <text x="748" y="294" class="body">순서를 보존한 실제 검색 결과</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1092" y="205" width="200" height="116" rx="17" fill="#FFFFFF"/>
+    <text x="1114" y="242" class="box-title">Answer LLM</text>
+    <text x="1114" y="274" class="body">문맥 기반 생성</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="1356" y="205" width="166" height="116" rx="17" fill="#FFFFFF" stroke="#A78BFA" stroke-width="2"/>
+    <text x="1378" y="242" class="box-title">답변</text>
+    <text x="1378" y="274" class="code">response: str</text>
+  </g>
+  <path d="M338 263 H392" class="edge"/>
+  <path d="M662 263 H716" class="edge"/>
+  <path d="M1028 263 H1082" class="edge"/>
+  <path d="M1292 263 H1346" class="edge"/>
+
+  <rect x="78" y="342" width="650" height="32" rx="10" fill="#FFF7ED" stroke="#FDBA74"/>
+  <text x="94" y="364" class="code">reference: str · 사람이 준비하거나 합성한 기준 답</text>
+  <rect x="756" y="342" width="766" height="32" rx="10" fill="#F1F5F9" stroke="#CBD5E1" stroke-dasharray="6 5"/>
+  <text x="772" y="364" class="code">reference_contexts: list[str] · 데이터 계약에는 보존하지만 아래 네 ascore 호출에는 직접 전달하지 않음</text>
+
+  <text x="62" y="438" class="lane" fill="#315B8A">지표별 질문과 낮은 점수의 다음 조치</text>
+
+  <g filter="url(#shadow)">
+    <rect x="62" y="468" width="354" height="274" rx="20" fill="#164E63"/>
+    <text x="86" y="508" class="metric-title">Faithfulness</text>
+    <text x="86" y="542" class="metric-body">답변의 주장이 검색 문맥에</text>
+    <text x="86" y="566" class="metric-body">실제로 근거를 두는가?</text>
+    <text x="86" y="604" class="metric-code">user_input · response</text>
+    <text x="86" y="628" class="metric-code">retrieved_contexts</text>
+    <rect x="86" y="660" width="306" height="58" rx="12" fill="#0E7490"/>
+    <text x="102" y="685" class="metric-body">낮음 → 문맥 밖 답변 금지,</text>
+    <text x="102" y="708" class="metric-body">인용·모름 응답 규칙 강화</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="436" y="468" width="354" height="274" rx="20" fill="#4C1D95"/>
+    <text x="460" y="508" class="metric-title">Answer Relevancy</text>
+    <text x="460" y="542" class="metric-body">답변이 질문 의도를 직접</text>
+    <text x="460" y="566" class="metric-body">다루고 불필요한 말을 줄였는가?</text>
+    <text x="460" y="604" class="metric-code">user_input · response</text>
+    <rect x="460" y="660" width="306" height="58" rx="12" fill="#6D28D9"/>
+    <text x="476" y="685" class="metric-body">낮음 → 질문에 먼저 답하고</text>
+    <text x="476" y="708" class="metric-body">불필요한 부연을 줄임</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="810" y="468" width="354" height="274" rx="20" fill="#14532D"/>
+    <text x="834" y="508" class="metric-title">Context Precision</text>
+    <text x="834" y="542" class="metric-body">관련 chunk가 검색 결과의</text>
+    <text x="834" y="566" class="metric-body">앞 순위에 배치되었는가?</text>
+    <text x="834" y="604" class="metric-code">user_input · reference</text>
+    <text x="834" y="628" class="metric-code">retrieved_contexts</text>
+    <rect x="834" y="660" width="306" height="58" rx="12" fill="#15803D"/>
+    <text x="850" y="685" class="metric-body">낮음 → reranker 또는</text>
+    <text x="850" y="708" class="metric-body">검색 순위 설정 점검</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="1184" y="468" width="354" height="274" rx="20" fill="#9A3412"/>
+    <text x="1208" y="508" class="metric-title">Context Recall</text>
+    <text x="1208" y="542" class="metric-body">기준 답에 필요한 근거가</text>
+    <text x="1208" y="566" class="metric-body">검색 문맥에 빠짐없이 있는가?</text>
+    <text x="1208" y="604" class="metric-code">user_input · reference</text>
+    <text x="1208" y="628" class="metric-code">retrieved_contexts</text>
+    <rect x="1208" y="660" width="306" height="58" rx="12" fill="#C2410C"/>
+    <text x="1224" y="685" class="metric-body">낮음 → k·chunk·query·</text>
+    <text x="1224" y="708" class="metric-body">embedding을 먼저 점검</text>
+  </g>
+
+  <rect x="62" y="782" width="1476" height="76" rx="18" fill="#0F172A"/>
+  <text x="92" y="813" class="box-title" fill="#FFFFFF">해석 경계</text>
+  <text x="92" y="840" class="body" fill="#CBD5E1">네 점수는 대체로 높을수록 좋지만 정답률이 아니다. 같은 평가셋·judge·prompt·검색 설정에서 변경 전후를 비교하고 낮은 행의 문맥과 reason을 함께 읽는다.</text>
+</svg>
