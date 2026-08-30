@@ -28,5 +28,7 @@
 | `02_gan_training_step.svg` | 교안용 재구성 도식 | [Generative Adversarial Nets](https://arxiv.org/abs/1406.2661)의 판별자·생성자 최적화 목표와 현재 교안의 두 단계 학습 코드를 연결해 재구성 |
 | `03_latent_diffusion_pipeline.svg` | 교안용 재구성 도식 | [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752), [Hugging Face Diffusers Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)의 text encoder·U-Net·scheduler·VAE 흐름을 재구성 |
 | `04_gpt_image_api_flow.svg` | 교안용 재구성 도식 | [OpenAI Image Generation 가이드](https://developers.openai.com/api/docs/guides/image-generation)의 Python 응답 처리 순서를 현재 교안의 `.env` 로딩·상대 경로 저장 흐름에 맞게 재구성 |
+| `05_stable_diffusion_single_output.png` | 원본 교안 실행 결과 | `09_multimodal/00_origin/04_image_generation/02_stable_diffusion.ipynb`의 단일 prompt 실행 결과를 원본 출력에서 추출 |
+| `06_stable_diffusion_batch_output.png` | 원본 교안 실행 결과 | `09_multimodal/00_origin/04_image_generation/02_stable_diffusion.ipynb`의 3개 prompt 배치 실행 결과를 원본 출력에서 추출 |
 
 공식 이미지와 상표의 권리는 각 원저작자에게 있다. 공식 문서를 바탕으로 제작한 교안용 도식은 해당 개념을 수업 코드 흐름에 맞게 재구성한 자료이다.

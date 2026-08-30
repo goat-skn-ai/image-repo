@@ -71,6 +71,16 @@
       "path": "09_multimodal/05_image_generation/04_gpt_image_api_flow.svg",
       "sha256": "ff4dc7e076504c7eeb5487be66431124ae0b7fea5cac5031f8516f2cc5d93212",
       "bytes": 4185
+    },
+    {
+      "path": "09_multimodal/05_image_generation/05_stable_diffusion_single_output.png",
+      "sha256": "7665992bb61dffd51110e4a20c37590e6d30d8a227d4a857cb00f95402b657f1",
+      "bytes": 440456
+    },
+    {
+      "path": "09_multimodal/05_image_generation/06_stable_diffusion_batch_output.png",
+      "sha256": "cd3f84633cee9768e2d6f6f81e250aed6cca15e956c0ab0a31142b061cae4c43",
+      "bytes": 575596
     }
   ]
 }
