@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="740" viewBox="0 0 1400 740" role="img" aria-labelledby="title desc">
+  <title id="title">GAN discriminator and generator training steps</title>
+  <desc id="desc">The diagram separates discriminator optimization from generator optimization and shows which network is updated in each pass.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#334155"/></marker>
+    <style>.title{font:700 34px Arial;fill:#0f172a}.sub{font:400 18px Arial;fill:#475569}.head{font:700 26px Arial}.label{font:600 18px Arial;fill:#0f172a}.small{font:400 16px Arial;fill:#334155}.box{rx:16;ry:16;stroke-width:2}.flow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}.dash{stroke:#64748b;stroke-width:2;stroke-dasharray:8 7;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1400" height="740" fill="#f8fafc"/>
+  <text x="700" y="50" text-anchor="middle" class="title">One GAN Training Iteration = Two Optimization Passes</text>
+  <text x="700" y="80" text-anchor="middle" class="sub">The same Generator and Discriminator participate, but only one network is updated at a time</text>
+
+  <rect x="45" y="115" width="1310" height="255" rx="24" fill="#eff6ff" stroke="#60a5fa" stroke-width="3"/>
+  <text x="80" y="158" class="head" fill="#1d4ed8">A. Update the Discriminator (D)</text>
+  <rect x="90" y="205" width="110" height="62" class="box" fill="#fff" stroke="#3b82f6"/>
+  <text x="145" y="242" text-anchor="middle" class="label">Real x</text>
+  <rect x="90" y="292" width="110" height="62" class="box" fill="#fff" stroke="#3b82f6"/>
+  <text x="145" y="329" text-anchor="middle" class="label">Noise z</text>
+  <rect x="260" y="282" width="135" height="82" class="box" fill="#bfdbfe" stroke="#3b82f6"/>
+  <text x="327" y="316" text-anchor="middle" class="label">Generator</text>
+  <text x="327" y="341" text-anchor="middle" class="small">G is frozen</text>
+  <rect x="465" y="217" width="165" height="110" class="box" fill="#93c5fd" stroke="#3b82f6"/>
+  <text x="547" y="260" text-anchor="middle" class="label">Discriminator</text>
+  <text x="547" y="286" text-anchor="middle" class="small">D is updated</text>
+  <rect x="710" y="205" width="155" height="62" class="box" fill="#fff" stroke="#3b82f6"/>
+  <text x="787" y="231" text-anchor="middle" class="label">D(real)</text>
+  <text x="787" y="253" text-anchor="middle" class="small">target = 1</text>
+  <rect x="710" y="292" width="155" height="62" class="box" fill="#fff" stroke="#3b82f6"/>
+  <text x="787" y="318" text-anchor="middle" class="label">D(fake)</text>
+  <text x="787" y="340" text-anchor="middle" class="small">target = 0</text>
+  <rect x="945" y="217" width="175" height="110" class="box" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="1032" y="259" text-anchor="middle" class="label">D loss</text>
+  <text x="1032" y="285" text-anchor="middle" class="small">real BCE + fake BCE</text>
+  <rect x="1190" y="230" width="120" height="84" class="box" fill="#2563eb" stroke="#1d4ed8"/>
+  <text x="1250" y="266" text-anchor="middle" class="label" fill="#fff">backward</text>
+  <text x="1250" y="291" text-anchor="middle" class="small" fill="#fff">D step</text>
+  <path d="M200 236 H462" class="flow"/><path d="M200 323 H257" class="flow"/><path d="M395 323 H462" class="dash"/><path d="M630 245 H707" class="flow"/><path d="M630 299 H707" class="flow"/><path d="M865 236 H942" class="flow"/><path d="M865 323 H942" class="flow"/><path d="M1120 272 H1187" class="flow"/>
+
+  <rect x="45" y="405" width="1310" height="255" rx="24" fill="#ecfdf5" stroke="#34d399" stroke-width="3"/>
+  <text x="80" y="448" class="head" fill="#047857">B. Update the Generator (G)</text>
+  <rect x="90" y="515" width="110" height="62" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="145" y="552" text-anchor="middle" class="label">Noise z</text>
+  <rect x="280" y="500" width="155" height="92" class="box" fill="#6ee7b7" stroke="#10b981"/>
+  <text x="357" y="538" text-anchor="middle" class="label">Generator</text>
+  <text x="357" y="565" text-anchor="middle" class="small">G is updated</text>
+  <rect x="520" y="515" width="120" height="62" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="580" y="552" text-anchor="middle" class="label">Fake G(z)</text>
+  <rect x="720" y="500" width="175" height="92" class="box" fill="#a7f3d0" stroke="#10b981"/>
+  <text x="807" y="538" text-anchor="middle" class="label">Discriminator</text>
+  <text x="807" y="565" text-anchor="middle" class="small">D is frozen</text>
+  <rect x="975" y="500" width="165" height="92" class="box" fill="#d1fae5" stroke="#10b981"/>
+  <text x="1057" y="531" text-anchor="middle" class="label">G loss</text>
+  <text x="1057" y="557" text-anchor="middle" class="small">D(fake) vs target 1</text>
+  <rect x="1200" y="504" width="115" height="84" class="box" fill="#059669" stroke="#047857"/>
+  <text x="1257" y="540" text-anchor="middle" class="label" fill="#fff">backward</text>
+  <text x="1257" y="565" text-anchor="middle" class="small" fill="#fff">G step</text>
+  <path d="M200 546 H277" class="flow"/><path d="M435 546 H517" class="flow"/><path d="M640 546 H717" class="flow"/><path d="M895 546 H972" class="flow"/><path d="M1140 546 H1197" class="flow"/>
+
+  <rect x="260" y="690" width="880" height="32" rx="16" fill="#e2e8f0"/>
+  <text x="700" y="712" text-anchor="middle" class="small">After training, discard D and generate images with one forward pass through G</text>
+</svg>

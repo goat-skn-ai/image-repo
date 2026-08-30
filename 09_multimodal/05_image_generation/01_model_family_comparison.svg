@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="660" viewBox="0 0 1400 660" role="img" aria-labelledby="title desc">
+  <title id="title">VAE, GAN, and Diffusion comparison</title>
+  <desc id="desc">Three panels compare the main input, transformation, and output flow of VAE, GAN, and Diffusion image generation models.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#334155"/>
+    </marker>
+    <style>
+      .title{font:700 34px Arial,sans-serif;fill:#0f172a}.subtitle{font:400 18px Arial,sans-serif;fill:#475569}
+      .panelTitle{font:700 28px Arial,sans-serif}.label{font:600 18px Arial,sans-serif;fill:#0f172a}.small{font:400 16px Arial,sans-serif;fill:#334155}
+      .flow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}.box{rx:16;ry:16;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="1400" height="660" fill="#f8fafc"/>
+  <text x="700" y="48" text-anchor="middle" class="title">Three Image Generation Families</text>
+  <text x="700" y="78" text-anchor="middle" class="subtitle">Read each panel as input → learned transformation → generated output</text>
+
+  <rect x="35" y="110" width="420" height="470" rx="24" fill="#eef2ff" stroke="#818cf8" stroke-width="3"/>
+  <text x="245" y="155" text-anchor="middle" class="panelTitle" fill="#4338ca">VAE</text>
+  <text x="245" y="182" text-anchor="middle" class="small">Variational Autoencoder</text>
+  <rect x="65" y="230" width="95" height="60" class="box" fill="#fff" stroke="#6366f1"/>
+  <text x="112" y="266" text-anchor="middle" class="label">Image x</text>
+  <rect x="195" y="220" width="105" height="80" class="box" fill="#c7d2fe" stroke="#6366f1"/>
+  <text x="247" y="266" text-anchor="middle" class="label">Encoder</text>
+  <rect x="335" y="220" width="90" height="80" class="box" fill="#e0e7ff" stroke="#6366f1"/>
+  <text x="380" y="252" text-anchor="middle" class="label">μ, σ</text>
+  <text x="380" y="277" text-anchor="middle" class="small">sample z</text>
+  <path d="M160 260 H193" class="flow"/><path d="M300 260 H333" class="flow"/>
+  <rect x="105" y="350" width="120" height="72" class="box" fill="#c7d2fe" stroke="#6366f1"/>
+  <text x="165" y="392" text-anchor="middle" class="label">Decoder</text>
+  <rect x="285" y="350" width="130" height="72" class="box" fill="#fff" stroke="#6366f1"/>
+  <text x="350" y="380" text-anchor="middle" class="label">Image x̂</text>
+  <text x="350" y="405" text-anchor="middle" class="small">or new sample</text>
+  <path d="M380 302 C380 330 165 320 165 347" class="flow"/><path d="M225 386 H282" class="flow"/>
+  <text x="245" y="485" text-anchor="middle" class="label">Structured latent space</text>
+  <text x="245" y="516" text-anchor="middle" class="small">reconstruction + distribution alignment</text>
+  <text x="245" y="548" text-anchor="middle" class="small">useful for interpolation and representation</text>
+
+  <rect x="490" y="110" width="420" height="470" rx="24" fill="#ecfdf5" stroke="#34d399" stroke-width="3"/>
+  <text x="700" y="155" text-anchor="middle" class="panelTitle" fill="#047857">GAN</text>
+  <text x="700" y="182" text-anchor="middle" class="small">Generative Adversarial Network</text>
+  <rect x="520" y="230" width="95" height="60" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="567" y="266" text-anchor="middle" class="label">Noise z</text>
+  <rect x="650" y="220" width="120" height="80" class="box" fill="#a7f3d0" stroke="#10b981"/>
+  <text x="710" y="252" text-anchor="middle" class="label">Generator</text>
+  <text x="710" y="277" text-anchor="middle" class="small">G(z)</text>
+  <rect x="805" y="230" width="80" height="60" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="845" y="266" text-anchor="middle" class="label">Fake</text>
+  <path d="M615 260 H647" class="flow"/><path d="M770 260 H802" class="flow"/>
+  <rect x="520" y="360" width="95" height="60" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="567" y="396" text-anchor="middle" class="label">Real</text>
+  <rect x="675" y="345" width="135" height="90" class="box" fill="#6ee7b7" stroke="#10b981"/>
+  <text x="742" y="384" text-anchor="middle" class="label">Discriminator</text>
+  <text x="742" y="410" text-anchor="middle" class="small">D(x)</text>
+  <rect x="845" y="360" width="50" height="60" class="box" fill="#fff" stroke="#10b981"/>
+  <text x="870" y="396" text-anchor="middle" class="label">score</text>
+  <path d="M615 390 H672" class="flow"/><path d="M845 290 C845 330 790 320 770 344" class="flow"/><path d="M810 390 H842" class="flow"/>
+  <text x="700" y="485" text-anchor="middle" class="label">Adversarial learning</text>
+  <text x="700" y="516" text-anchor="middle" class="small">fast one-pass sampling after training</text>
+  <text x="700" y="548" text-anchor="middle" class="small">watch for instability and mode collapse</text>
+
+  <rect x="945" y="110" width="420" height="470" rx="24" fill="#fff7ed" stroke="#fb923c" stroke-width="3"/>
+  <text x="1155" y="155" text-anchor="middle" class="panelTitle" fill="#c2410c">Diffusion</text>
+  <text x="1155" y="182" text-anchor="middle" class="small">iterative noise prediction and removal</text>
+  <rect x="975" y="225" width="95" height="60" class="box" fill="#fff" stroke="#f97316"/>
+  <text x="1022" y="261" text-anchor="middle" class="label">Image x₀</text>
+  <rect x="1110" y="225" width="105" height="60" class="box" fill="#fed7aa" stroke="#f97316"/>
+  <text x="1162" y="251" text-anchor="middle" class="label">add noise</text>
+  <text x="1162" y="274" text-anchor="middle" class="small">forward</text>
+  <rect x="1250" y="225" width="85" height="60" class="box" fill="#fff" stroke="#f97316"/>
+  <text x="1292" y="261" text-anchor="middle" class="label">x_t</text>
+  <path d="M1070 255 H1107" class="flow"/><path d="M1215 255 H1247" class="flow"/>
+  <rect x="975" y="360" width="95" height="60" class="box" fill="#fff" stroke="#f97316"/>
+  <text x="1022" y="396" text-anchor="middle" class="label">Noise x_T</text>
+  <rect x="1110" y="345" width="115" height="90" class="box" fill="#fdba74" stroke="#f97316"/>
+  <text x="1167" y="382" text-anchor="middle" class="label">Denoiser</text>
+  <text x="1167" y="407" text-anchor="middle" class="small">repeat T steps</text>
+  <rect x="1260" y="360" width="75" height="60" class="box" fill="#fff" stroke="#f97316"/>
+  <text x="1297" y="396" text-anchor="middle" class="label">Image</text>
+  <path d="M1070 390 H1107" class="flow"/><path d="M1225 390 H1257" class="flow"/>
+  <text x="1155" y="485" text-anchor="middle" class="label">Stable and controllable generation</text>
+  <text x="1155" y="516" text-anchor="middle" class="small">text conditions can guide each denoising step</text>
+  <text x="1155" y="548" text-anchor="middle" class="small">higher compute cost from repeated inference</text>
+
+  <rect x="150" y="610" width="1100" height="32" rx="16" fill="#e2e8f0"/>
+  <text x="700" y="632" text-anchor="middle" class="small">Choose by learning objective, output control, speed, compute budget, and data rights</text>
+</svg>

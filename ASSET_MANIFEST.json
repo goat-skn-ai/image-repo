@@ -51,6 +51,26 @@
       "path": "08_llm/14_lm_evaluation/05_ragas/ragas_metric_input_map.svg",
       "sha256": "884754a4ed746774bd1add4f2ef5c962bab39aad7d6429ca6de47aac7a66eb36",
       "bytes": 7913
+    },
+    {
+      "path": "09_multimodal/05_image_generation/01_model_family_comparison.svg",
+      "sha256": "66c6b4ed6f84d73ff66ab1c4d433af23e5825106993fbc794624c56163106264",
+      "bytes": 7125
+    },
+    {
+      "path": "09_multimodal/05_image_generation/02_gan_training_step.svg",
+      "sha256": "f945e3946a9c0c477e4df5ff01ba67aa809da7f8f890258b0d7e55263b67167d",
+      "bytes": 5554
+    },
+    {
+      "path": "09_multimodal/05_image_generation/03_latent_diffusion_pipeline.svg",
+      "sha256": "1c7c99cafb7919292d1297dae4396ac73b30ffb2b74a7d633f7a9fc7bbcbbc57",
+      "bytes": 4799
+    },
+    {
+      "path": "09_multimodal/05_image_generation/04_gpt_image_api_flow.svg",
+      "sha256": "ff4dc7e076504c7eeb5487be66431124ae0b7fea5cac5031f8516f2cc5d93212",
+      "bytes": 4185
     }
   ]
 }

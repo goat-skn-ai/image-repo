@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">GPT Image API request and result handling flow</title>
+  <desc id="desc">The diagram shows a prompt and API key entering the OpenAI client, an image generation request returning Base64 JSON, then decoding, saving, and displaying the PNG.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#334155"/></marker><style>.title{font:700 34px Arial;fill:#0f172a}.sub{font:400 18px Arial;fill:#475569}.head{font:700 20px Arial;fill:#0f172a}.code{font:600 16px Menlo,Consolas,monospace;fill:#0f172a}.small{font:400 15px Arial;fill:#334155}.box{rx:18;ry:18;stroke-width:2}.flow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}.secure{stroke:#7c3aed;stroke-width:3;stroke-dasharray:8 7;fill:none;marker-end:url(#arrow)}</style></defs>
+  <rect width="1400" height="520" fill="#f8fafc"/>
+  <text x="700" y="50" text-anchor="middle" class="title">GPT Image API: Request → Decode → Save → Display</text>
+  <text x="700" y="82" text-anchor="middle" class="sub">A successful API response is not yet an image file; the Base64 payload must be decoded</text>
+
+  <rect x="40" y="185" width="170" height="100" class="box" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text x="125" y="225" text-anchor="middle" class="head">Prompt</text>
+  <text x="125" y="254" text-anchor="middle" class="small">what to generate</text>
+  <rect x="40" y="335" width="170" height="85" class="box" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text x="125" y="370" text-anchor="middle" class="code">OPENAI_API_KEY</text>
+  <text x="125" y="397" text-anchor="middle" class="small">loaded from .env</text>
+
+  <rect x="280" y="170" width="230" height="130" class="box" fill="#ddd6fe" stroke="#8b5cf6"/>
+  <text x="395" y="215" text-anchor="middle" class="head">OpenAI Client</text>
+  <text x="395" y="249" text-anchor="middle" class="code">OpenAI()</text>
+  <text x="395" y="278" text-anchor="middle" class="small">credentials stay outside code</text>
+  <path d="M210 235 H277" class="flow"/><path d="M210 377 C250 377 250 265 277 265" class="secure"/>
+
+  <rect x="580" y="170" width="250" height="130" class="box" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="705" y="211" text-anchor="middle" class="head">Generate Request</text>
+  <text x="705" y="244" text-anchor="middle" class="code">client.images.generate()</text>
+  <text x="705" y="274" text-anchor="middle" class="small">model + prompt · paid call</text>
+  <path d="M510 235 H577" class="flow"/>
+
+  <rect x="900" y="170" width="210" height="130" class="box" fill="#cffafe" stroke="#06b6d4"/>
+  <text x="1005" y="211" text-anchor="middle" class="head">API Response</text>
+  <text x="1005" y="244" text-anchor="middle" class="code">data[0].b64_json</text>
+  <text x="1005" y="274" text-anchor="middle" class="small">Base64-encoded bytes</text>
+  <path d="M830 235 H897" class="flow"/>
+
+  <rect x="1180" y="120" width="180" height="85" class="box" fill="#dcfce7" stroke="#22c55e"/>
+  <text x="1270" y="156" text-anchor="middle" class="head">Decode</text>
+  <text x="1270" y="184" text-anchor="middle" class="code">b64decode()</text>
+  <rect x="1180" y="235" width="180" height="85" class="box" fill="#ecfccb" stroke="#84cc16"/>
+  <text x="1270" y="271" text-anchor="middle" class="head">Save PNG</text>
+  <text x="1270" y="299" text-anchor="middle" class="small">relative outputs path</text>
+  <rect x="1180" y="350" width="180" height="85" class="box" fill="#fff7ed" stroke="#f97316"/>
+  <text x="1270" y="386" text-anchor="middle" class="head">Display</text>
+  <text x="1270" y="414" text-anchor="middle" class="small">inspect generated image</text>
+  <path d="M1110 220 C1145 220 1145 162 1177 162" class="flow"/>
+  <path d="M1270 205 V232" class="flow"/><path d="M1270 320 V347" class="flow"/>
+
+  <rect x="350" y="455" width="700" height="34" rx="17" fill="#e2e8f0"/>
+  <text x="700" y="478" text-anchor="middle" class="small">Before running: confirm API access, expected cost, output usage rights, and content policy</text>
+</svg>

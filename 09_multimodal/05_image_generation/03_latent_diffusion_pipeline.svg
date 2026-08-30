@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700" role="img" aria-labelledby="title desc">
+  <title id="title">Latent diffusion text-to-image pipeline</title>
+  <desc id="desc">A prompt becomes a text embedding, random latent noise is iteratively denoised with a scheduler, and a VAE decoder converts the final latent into an image.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0 L0 6 L9 3 z" fill="#334155"/></marker><style>.title{font:700 34px Arial;fill:#0f172a}.sub{font:400 18px Arial;fill:#475569}.head{font:700 21px Arial;fill:#0f172a}.small{font:400 16px Arial;fill:#334155}.box{rx:18;ry:18;stroke-width:2}.flow{stroke:#334155;stroke-width:3;fill:none;marker-end:url(#arrow)}.loop{stroke:#ea580c;stroke-width:4;fill:none;marker-end:url(#arrow)}</style></defs>
+  <rect width="1400" height="700" fill="#f8fafc"/>
+  <text x="700" y="50" text-anchor="middle" class="title">Latent Diffusion: Text Condition + Iterative Denoising</text>
+  <text x="700" y="82" text-anchor="middle" class="sub">Stable Diffusion performs the expensive diffusion process in a smaller latent space</text>
+
+  <rect x="55" y="150" width="180" height="90" class="box" fill="#f5f3ff" stroke="#8b5cf6"/>
+  <text x="145" y="188" text-anchor="middle" class="head">Prompt</text>
+  <text x="145" y="216" text-anchor="middle" class="small">text instruction</text>
+  <rect x="305" y="135" width="220" height="120" class="box" fill="#ddd6fe" stroke="#8b5cf6"/>
+  <text x="415" y="180" text-anchor="middle" class="head">Tokenizer +</text>
+  <text x="415" y="207" text-anchor="middle" class="head">Text Encoder</text>
+  <text x="415" y="235" text-anchor="middle" class="small">prompt → embedding</text>
+  <path d="M235 195 H302" class="flow"/>
+  <rect x="600" y="150" width="200" height="90" class="box" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text x="700" y="188" text-anchor="middle" class="head">Text Embedding</text>
+  <text x="700" y="216" text-anchor="middle" class="small">conditioning signal</text>
+  <path d="M525 195 H597" class="flow"/>
+
+  <rect x="55" y="385" width="180" height="90" class="box" fill="#fff7ed" stroke="#f97316"/>
+  <text x="145" y="423" text-anchor="middle" class="head">Seed</text>
+  <text x="145" y="451" text-anchor="middle" class="small">reproducible RNG</text>
+  <rect x="305" y="370" width="220" height="120" class="box" fill="#fed7aa" stroke="#f97316"/>
+  <text x="415" y="415" text-anchor="middle" class="head">Random Latent</text>
+  <text x="415" y="442" text-anchor="middle" class="head">Noise z_t</text>
+  <text x="415" y="470" text-anchor="middle" class="small">small spatial representation</text>
+  <path d="M235 430 H302" class="flow"/>
+
+  <rect x="610" y="335" width="280" height="190" class="box" fill="#ffedd5" stroke="#f97316" stroke-width="3"/>
+  <text x="750" y="382" text-anchor="middle" class="head">Denoiser (U-Net)</text>
+  <text x="750" y="414" text-anchor="middle" class="small">predicts noise from latent, timestep,</text>
+  <text x="750" y="440" text-anchor="middle" class="small">and text embedding</text>
+  <rect x="660" y="465" width="180" height="42" rx="12" fill="#fff" stroke="#fb923c"/>
+  <text x="750" y="492" text-anchor="middle" class="small">guidance controls text strength</text>
+  <path d="M525 430 H607" class="flow"/>
+  <path d="M700 240 V332" class="flow"/>
+
+  <rect x="950" y="350" width="180" height="160" class="box" fill="#fffbeb" stroke="#f59e0b"/>
+  <text x="1040" y="397" text-anchor="middle" class="head">Scheduler</text>
+  <text x="1040" y="428" text-anchor="middle" class="small">chooses timesteps</text>
+  <text x="1040" y="454" text-anchor="middle" class="small">and updates latent</text>
+  <text x="1040" y="486" text-anchor="middle" class="small">repeat for N steps</text>
+  <path d="M890 430 H947" class="flow"/>
+  <path d="M1040 510 C1040 590 750 590 750 528" class="loop"/>
+
+  <rect x="1190" y="255" width="160" height="110" class="box" fill="#dbeafe" stroke="#3b82f6"/>
+  <text x="1270" y="299" text-anchor="middle" class="head">VAE Decoder</text>
+  <text x="1270" y="329" text-anchor="middle" class="small">latent → pixels</text>
+  <path d="M1130 405 C1170 405 1170 310 1187 310" class="flow"/>
+  <rect x="1190" y="440" width="160" height="110" class="box" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="1270" y="486" text-anchor="middle" class="head">Generated</text>
+  <text x="1270" y="516" text-anchor="middle" class="head">Image</text>
+  <path d="M1270 365 V437" class="flow"/>
+
+  <rect x="170" y="620" width="1060" height="42" rx="20" fill="#e2e8f0"/>
+  <text x="700" y="647" text-anchor="middle" class="small">seed fixes the starting noise · steps control loop length · guidance_scale controls prompt influence</text>
+</svg>

@@ -20,4 +20,13 @@
 | `02_lm_eval_harness/lm_eval_task_pipeline.svg` | 교안용 재구성 도식 | [lm-evaluation-harness Task Guide](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/task_guide.md), [Command-Line Interface](https://github.com/EleutherAI/lm-evaluation-harness/blob/main/docs/interface.md)의 task·request·filter·metric·sample 흐름을 바탕으로 제작 |
 | `05_ragas/ragas_metric_input_map.svg` | 교안용 재구성 도식 | [RAGAS Metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/), [Faithfulness 공식 설명](https://github.com/vibrantlabsai/ragas/blob/main/docs/concepts/metrics/available_metrics/faithfulness.md), [RAGAS 원 논문](https://aclanthology.org/2024.eacl-demo.16/)을 바탕으로 현재 collections API의 입력 계약에 맞게 제작 |
 
+## 09_multimodal/05_image_generation
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_model_family_comparison.svg` | 교안용 재구성 도식 | [Auto-Encoding Variational Bayes](https://arxiv.org/abs/1312.6114), [Generative Adversarial Nets](https://arxiv.org/abs/1406.2661), [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239)의 입력·학습·생성 구조를 비교해 재구성 |
+| `02_gan_training_step.svg` | 교안용 재구성 도식 | [Generative Adversarial Nets](https://arxiv.org/abs/1406.2661)의 판별자·생성자 최적화 목표와 현재 교안의 두 단계 학습 코드를 연결해 재구성 |
+| `03_latent_diffusion_pipeline.svg` | 교안용 재구성 도식 | [High-Resolution Image Synthesis with Latent Diffusion Models](https://arxiv.org/abs/2112.10752), [Hugging Face Diffusers Stable Diffusion](https://huggingface.co/docs/diffusers/api/pipelines/stable_diffusion/text2img)의 text encoder·U-Net·scheduler·VAE 흐름을 재구성 |
+| `04_gpt_image_api_flow.svg` | 교안용 재구성 도식 | [OpenAI Image Generation 가이드](https://developers.openai.com/api/docs/guides/image-generation)의 Python 응답 처리 순서를 현재 교안의 `.env` 로딩·상대 경로 저장 흐름에 맞게 재구성 |
+
 공식 이미지와 상표의 권리는 각 원저작자에게 있다. 공식 문서를 바탕으로 제작한 교안용 도식은 해당 개념을 수업 코드 흐름에 맞게 재구성한 자료이다.
