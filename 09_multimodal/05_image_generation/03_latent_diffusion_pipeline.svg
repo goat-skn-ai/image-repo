@@ -48,6 +48,7 @@
   <rect x="1190" y="255" width="160" height="110" class="box" fill="#dbeafe" stroke="#3b82f6"/>
   <text x="1270" y="299" text-anchor="middle" class="head">VAE Decoder</text>
   <text x="1270" y="329" text-anchor="middle" class="small">latent → pixels</text>
+  <text x="1140" y="335" text-anchor="middle" class="small">after N steps</text>
   <path d="M1130 405 C1170 405 1170 310 1187 310" class="flow"/>
   <rect x="1190" y="440" width="160" height="110" class="box" fill="#eff6ff" stroke="#3b82f6"/>
   <text x="1270" y="486" text-anchor="middle" class="head">Generated</text>
