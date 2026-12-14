@@ -3,6 +3,31 @@
   "project": "SKN AI teaching notebook image assets",
   "assets": [
     {
+      "path": "04_data_analysis/01_numpy/01_ndarray/array_axes_attributes_v1.svg",
+      "sha256": "c008b0ae687aadd1feb387cb0af708fce0814d31e353b19410ee60c5060aef01",
+      "bytes": 23207
+    },
+    {
+      "path": "04_data_analysis/01_numpy/01_ndarray/list_ndarray_addition_v1.svg",
+      "sha256": "4c9b62d358021d9c3879a2b23eef6e9ba565d329e2a513f3ad4cda4b7e92286a",
+      "bytes": 25616
+    },
+    {
+      "path": "04_data_analysis/01_numpy/04_statistics/outlier_mean_median_v1.svg",
+      "sha256": "e0ce554f16ffa286d1b8f2fd33724b0d3a38eb8012806a11c0cd1e145dcc3d60",
+      "bytes": 47195
+    },
+    {
+      "path": "04_data_analysis/01_numpy/05_sort/argsort_indices_v1.svg",
+      "sha256": "8b7d1d579a7b4dfc8e4b75a63b62572dcd2b8252b736413d2e04ef95e02a3f80",
+      "bytes": 22387
+    },
+    {
+      "path": "04_data_analysis/01_numpy/06_merge_split/vstack_hstack_arrays_v1.svg",
+      "sha256": "aa7ac08ee3f1f16a953cb001d8d575cfc18cd147269ed463ef81b232d8139d53",
+      "bytes": 37315
+    },
+    {
       "path": "08_llm/08_langgraph/01_langgraph_basics/02_official_single_node_graph.png",
       "sha256": "3cfb942b1d9b3c339b1b9e8cdc9ce9d9fc012b03f81e4466034e533b0d2d6ad1",
       "bytes": 9505

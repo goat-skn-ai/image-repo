@@ -1,5 +1,15 @@
 # 이미지 출처
 
+## 04_data_analysis/01_numpy
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_ndarray/list_ndarray_addition_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_01_title.png`를 `01_ndarray.ipynb` 셀 1, 4, 5 예제 기준으로 다시 그림 |
+| `01_ndarray/array_axes_attributes_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_02_shape.png`를 `01_ndarray.ipynb` 셀 13, 18, 20 예제 기준으로 다시 그림 |
+| `04_statistics/outlier_mean_median_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_13_statistics_center.png`를 `04_statistics.ipynb` 셀 5, 7 예제 기준으로 다시 그림 |
+| `05_sort/argsort_indices_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_15_sort_argsort.png`를 `05_sort.ipynb` 셀 9, 10의 오름차순 argsort 예제 기준으로 다시 그림 |
+| `06_merge_split/vstack_hstack_arrays_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_17_merge_split.png`를 `06_merge_split.ipynb` 셀 11, 15, 17 예제 기준으로 다시 그림 |
+
 ## 08_llm/08_langgraph/01_langgraph_basics
 
 | 파일 | 구분 | 출처 또는 제작 기준 |
