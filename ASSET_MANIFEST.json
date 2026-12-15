@@ -13,6 +13,11 @@
       "bytes": 25616
     },
     {
+      "path": "04_data_analysis/01_numpy/02_indexing_slicing/fancy_index_positions_v1.svg",
+      "sha256": "52cff3fa0aa377e710ba06bf357c845d3d6f560244c12662313a0a2425269f15",
+      "bytes": 25013
+    },
+    {
       "path": "04_data_analysis/01_numpy/02_indexing_slicing/fancy_indexing_v1.png",
       "sha256": "c76bdf8f3d67523ca9edb28fd32687966372fed608dfed874a1878dc93fea527",
       "bytes": 43198
@@ -23,6 +28,11 @@
       "bytes": 53124
     },
     {
+      "path": "04_data_analysis/01_numpy/03_operation/broadcast_right_alignment_v1.svg",
+      "sha256": "211e8aae528dac8c1bbd2ee397a54b3a8b964982a27558e5c4eed1807942db94",
+      "bytes": 35827
+    },
+    {
       "path": "04_data_analysis/01_numpy/03_operation/broadcasting_examples_v1.png",
       "sha256": "9eabcabd612a21348f4ecdc02deca3230cd2f059880ac872947dfeb91c6f6d97",
       "bytes": 65983
@@ -31,6 +41,16 @@
       "path": "04_data_analysis/01_numpy/03_operation/matrix_multiplication_v1.png",
       "sha256": "9cb7bd100e250cc0ee4fb4348bc0549f2070e13e2795726e16fb2e02f9d90e2a",
       "bytes": 54623
+    },
+    {
+      "path": "04_data_analysis/01_numpy/03_operation/matrix_product_first_entry_v1.svg",
+      "sha256": "78d7815f1ef39b995ee0bd742168f6006518729ccac8f8e8d069ea0220d9ffec",
+      "bytes": 29517
+    },
+    {
+      "path": "04_data_analysis/01_numpy/03_operation/sum_by_axis_v1.svg",
+      "sha256": "78137176f84de7aa222644bf184df9078a483449b42e99f10bfd7426b2f6e00a",
+      "bytes": 28180
     },
     {
       "path": "04_data_analysis/01_numpy/04_statistics/outlier_mean_median_v1.svg",
@@ -58,9 +78,19 @@
       "bytes": 37315
     },
     {
+      "path": "04_data_analysis/01_numpy/07_reshape/reshape_three_by_four_v1.svg",
+      "sha256": "166cd8388ef575bc1015d3b862c44328bc0ab20b7596fb247afa2ceba7de39e0",
+      "bytes": 34168
+    },
+    {
       "path": "04_data_analysis/01_numpy/07_reshape/reshape_transpose_v1.png",
       "sha256": "5a6f116174f87f82b636c5c7527a2f7c523509209a15eb00518599d9fb4b68d6",
       "bytes": 60669
+    },
+    {
+      "path": "04_data_analysis/01_numpy/07_reshape/transpose_rows_to_columns_v1.svg",
+      "sha256": "1999cfffa9fc5457880b6813cee3ba506e3672e7c455bf11ce35699480949cfa",
+      "bytes": 31393
     },
     {
       "path": "08_llm/08_langgraph/01_langgraph_basics/02_official_single_node_graph.png",

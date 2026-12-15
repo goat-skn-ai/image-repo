@@ -7,15 +7,21 @@
 | `01_ndarray/list_ndarray_addition_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_01_title.png`를 `01_ndarray.ipynb` 셀 1, 4, 5 예제 기준으로 다시 그림 |
 | `01_ndarray/array_axes_attributes_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_02_shape.png`를 `01_ndarray.ipynb` 셀 13, 18, 20 예제 기준으로 다시 그림 |
 | `02_indexing_slicing/fancy_indexing_v1.png` | 기존 수업자료 그림 | 33기 슬라이드 `numpy_slide_06_fancy_indexing.png`(baseline-33 `visuals/images/`)를 바이트 그대로 올림, 원출처 미확인. `02_indexing_slicing.ipynb` 셀 17에서 사용 |
+| `02_indexing_slicing/fancy_index_positions_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_06_fancy_indexing.png`를 `02_indexing_slicing.ipynb` 셀 16의 코드와 저장 출력 기준으로 다시 그림 |
 | `03_operation/broadcasting_examples_v1.png` | 기존 수업자료 그림 | 33기 슬라이드 `numpy_slide_10_broadcasting_examples.png`(baseline-33 `visuals/images/`)를 바이트 그대로 올림, 원출처 미확인. `03_operation.ipynb` 셀 5에서 사용 |
 | `03_operation/matrix_multiplication_v1.png` | 기존 수업자료 그림 | 33기 슬라이드 `numpy_slide_11_matrix_multiplication.png`(baseline-33 `visuals/images/`)를 바이트 그대로 올림, 원출처 미확인. `03_operation.ipynb` 셀 29에서 사용 |
 | `03_operation/axis_v1.png` | 기존 수업자료 그림 | 33기 슬라이드 `numpy_slide_12_axis.png`(baseline-33 `visuals/images/`)를 바이트 그대로 올림, 원출처 미확인. `03_operation.ipynb` 셀 34에서 사용 |
+| `03_operation/broadcast_right_alignment_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_10_broadcasting_examples.png`를 `03_operation.ipynb` 셀 7, 9, 13의 shape와 결과 기준으로 다시 그림 |
+| `03_operation/matrix_product_first_entry_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_11_matrix_multiplication.png`를 `03_operation.ipynb` 셀 27, 28의 행렬곱 예제 기준으로 다시 그림 |
+| `03_operation/sum_by_axis_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_12_axis.png`를 `03_operation.ipynb` 셀 36, 38의 축별 집계 예제 기준으로 다시 그림 |
 | `04_statistics/outlier_mean_median_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_13_statistics_center.png`를 `04_statistics.ipynb` 셀 5, 7 예제 기준으로 다시 그림 |
 | `04_statistics/statistics_original_v1.png` | 기존 수업자료 그림 | 기존 수업자료 그림, 원출처 미확인. `04_statistics.ipynb` 셀 18에서 사용 |
 | `04_statistics/statistics_flowchart_v1.png` | 기존 수업자료 그림 | 기존 수업자료 그림, 원출처 미확인. `04_statistics.ipynb` 셀 54에서 사용 |
 | `05_sort/argsort_indices_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_15_sort_argsort.png`를 `05_sort.ipynb` 셀 9, 10의 오름차순 argsort 예제 기준으로 다시 그림 |
 | `06_merge_split/vstack_hstack_arrays_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_17_merge_split.png`를 `06_merge_split.ipynb` 셀 11, 15, 17 예제 기준으로 다시 그림 |
 | `07_reshape/reshape_transpose_v1.png` | 기존 수업자료 그림 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`(baseline-33 `visuals/images/`)를 바이트 그대로 올림, 원출처 미확인. `07_reshape.ipynb` 셀 5에서 사용 |
+| `07_reshape/reshape_three_by_four_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 3, 4의 reshape 예제 기준으로 다시 그림 |
+| `07_reshape/transpose_rows_to_columns_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 4의 결과와 셀 16의 전치 설명 기준으로 다시 그림 |
 
 ## 08_llm/08_langgraph/01_langgraph_basics
 
