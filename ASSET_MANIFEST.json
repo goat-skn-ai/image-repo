@@ -98,14 +98,29 @@
       "bytes": 21911
     },
     {
+      "path": "04_data_analysis/02_pandas/01_series/series_structure_v2.svg",
+      "sha256": "24337f96a2cbd66f51b1aa59cbe07308ce43e7f53194f35a9f026a30efff8d1e",
+      "bytes": 31488
+    },
+    {
       "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_column_row_series_v1.svg",
       "sha256": "e9c73c0f75b15a05e2a391cecaddb53e1f1e5e86e827ef8d5f2a6e635b126cfd",
       "bytes": 69306
     },
     {
+      "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_column_row_series_v2.svg",
+      "sha256": "64a40fb6784cb1f8f90021ab9a2f07b7608b54710cc4da4b04f2ba620569b5a7",
+      "bytes": 85059
+    },
+    {
       "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_series_overview_v1.svg",
       "sha256": "1bf3c7b39c83e74c0d88823ec056a89222d4a0562be41fff5b59c312efa0e875",
       "bytes": 79854
+    },
+    {
+      "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_series_overview_v2.svg",
+      "sha256": "084086f269513992604b63b684d73401388f7576160606d4734ac0df1a3fa8a3",
+      "bytes": 96022
     },
     {
       "path": "04_data_analysis/03_data_visualization/01_matplotlib/figure_axes_components_v1.png",

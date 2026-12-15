@@ -30,6 +30,9 @@
 | `01_series/series_structure_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `01_series.ipynb` 셀 0의 Series 정의와 셀 2의 인덱스, name 설명 기준 |
 | `02_dataframe/dataframe_series_overview_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 0의 index, columns, 열과 Series 설명 기준 |
 | `02_dataframe/dataframe_column_row_series_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 3의 df['열'] 선택과 셀 32, 33의 iloc 행 선택(index, name) 기준 |
+| `01_series/series_structure_v2.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `01_series.ipynb` 셀 3의 stocks_ser 코드와 저장 출력(인덱스 0~4, name 미국주식, dtype str) 기준 |
+| `02_dataframe/dataframe_series_overview_v2.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 0의 index, columns, 열과 Series 설명과 셀 31의 인물 표 df 저장 출력 기준 |
+| `02_dataframe/dataframe_column_row_series_v2.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 31의 df로 실행한 df['age']와 df.iloc[1]의 index, name 기준 |
 
 ## 04_data_analysis/03_data_visualization
 
