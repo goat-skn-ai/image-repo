@@ -23,6 +23,14 @@
 | `07_reshape/reshape_three_by_four_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 3, 4의 reshape 예제 기준으로 다시 그림 |
 | `07_reshape/transpose_rows_to_columns_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 4의 결과와 셀 16의 전치 설명 기준으로 다시 그림 |
 
+## 04_data_analysis/02_pandas
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_series/series_structure_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `01_series.ipynb` 셀 0의 Series 정의와 셀 2의 인덱스, name 설명 기준 |
+| `02_dataframe/dataframe_series_overview_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 0의 index, columns, 열과 Series 설명 기준 |
+| `02_dataframe/dataframe_column_row_series_v1.svg` | 교안용 재구성 도식 | 외부 자료 없이 새로 그림. `02_dataframe.ipynb` 셀 3의 df['열'] 선택과 셀 32, 33의 iloc 행 선택(index, name) 기준 |
+
 ## 04_data_analysis/03_data_visualization
 
 | 파일 | 구분 | 출처 또는 제작 기준 |

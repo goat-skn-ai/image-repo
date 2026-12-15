@@ -93,6 +93,21 @@
       "bytes": 31393
     },
     {
+      "path": "04_data_analysis/02_pandas/01_series/series_structure_v1.svg",
+      "sha256": "04651cfe7d593ce27551eeb985108a01443f98f593c96e2ac1316b863b0ae90a",
+      "bytes": 21911
+    },
+    {
+      "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_column_row_series_v1.svg",
+      "sha256": "e9c73c0f75b15a05e2a391cecaddb53e1f1e5e86e827ef8d5f2a6e635b126cfd",
+      "bytes": 69306
+    },
+    {
+      "path": "04_data_analysis/02_pandas/02_dataframe/dataframe_series_overview_v1.svg",
+      "sha256": "1bf3c7b39c83e74c0d88823ec056a89222d4a0562be41fff5b59c312efa0e875",
+      "bytes": 79854
+    },
+    {
       "path": "04_data_analysis/03_data_visualization/01_matplotlib/figure_axes_components_v1.png",
       "sha256": "6155a3946d55c3915a5f3798d23325207f311525c84f0578ecb8b27c04c3a4c0",
       "bytes": 60687
