@@ -13,9 +13,39 @@
       "bytes": 25616
     },
     {
+      "path": "04_data_analysis/01_numpy/02_indexing_slicing/fancy_indexing_v1.png",
+      "sha256": "c76bdf8f3d67523ca9edb28fd32687966372fed608dfed874a1878dc93fea527",
+      "bytes": 43198
+    },
+    {
+      "path": "04_data_analysis/01_numpy/03_operation/axis_v1.png",
+      "sha256": "677fd40f31f37cd4ccef7d94869acb868ba51b79b046981bae05e92d85ce10f3",
+      "bytes": 53124
+    },
+    {
+      "path": "04_data_analysis/01_numpy/03_operation/broadcasting_examples_v1.png",
+      "sha256": "9eabcabd612a21348f4ecdc02deca3230cd2f059880ac872947dfeb91c6f6d97",
+      "bytes": 65983
+    },
+    {
+      "path": "04_data_analysis/01_numpy/03_operation/matrix_multiplication_v1.png",
+      "sha256": "9cb7bd100e250cc0ee4fb4348bc0549f2070e13e2795726e16fb2e02f9d90e2a",
+      "bytes": 54623
+    },
+    {
       "path": "04_data_analysis/01_numpy/04_statistics/outlier_mean_median_v1.svg",
       "sha256": "e0ce554f16ffa286d1b8f2fd33724b0d3a38eb8012806a11c0cd1e145dcc3d60",
       "bytes": 47195
+    },
+    {
+      "path": "04_data_analysis/01_numpy/04_statistics/statistics_flowchart_v1.png",
+      "sha256": "8bb63e80dc06ec5e7ec94fbaf6975f2214ad9800888177d0b9922f12ba3efca3",
+      "bytes": 39034
+    },
+    {
+      "path": "04_data_analysis/01_numpy/04_statistics/statistics_original_v1.png",
+      "sha256": "9455b6bee6f2745b82a4327ed3abf07cd75de041820d1b3516c8af4fcdeeb00a",
+      "bytes": 1349708
     },
     {
       "path": "04_data_analysis/01_numpy/05_sort/argsort_indices_v1.svg",
@@ -26,6 +56,11 @@
       "path": "04_data_analysis/01_numpy/06_merge_split/vstack_hstack_arrays_v1.svg",
       "sha256": "aa7ac08ee3f1f16a953cb001d8d575cfc18cd147269ed463ef81b232d8139d53",
       "bytes": 37315
+    },
+    {
+      "path": "04_data_analysis/01_numpy/07_reshape/reshape_transpose_v1.png",
+      "sha256": "5a6f116174f87f82b636c5c7527a2f7c523509209a15eb00518599d9fb4b68d6",
+      "bytes": 60669
     },
     {
       "path": "08_llm/08_langgraph/01_langgraph_basics/02_official_single_node_graph.png",
