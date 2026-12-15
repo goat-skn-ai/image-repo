@@ -23,6 +23,25 @@
 | `07_reshape/reshape_three_by_four_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 3, 4의 reshape 예제 기준으로 다시 그림 |
 | `07_reshape/transpose_rows_to_columns_v1.svg` | 교안용 재구성 도식 | 33기 슬라이드 `numpy_slide_18_reshape_transpose.png`를 `07_reshape.ipynb` 셀 4의 결과와 셀 16의 전치 설명 기준으로 다시 그림 |
 
+## 04_data_analysis/03_data_visualization
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_matplotlib/figure_axes_components_v1.png` | 기존 수업자료 그림 | 39기 교재 보완 커밋(d4b2226, 2026-10-13)에서 처음 들어온 Matplotlib 그림, 만든 사람과 원출처 미확인. `01_matplotlib.ipynb` 셀 10에서 사용 |
+| `02_matplotlib_chart/chart_types_reference_v1.png` | 기존 수업자료 그림 | 39기 교재 보완 커밋(d4b2226, 2026-10-13)에서 처음 들어온 Matplotlib 그림, 만든 사람과 원출처 미확인. `02_matplotlib_chart.ipynb` 셀 0에서 사용 |
+| `homework_matplotlib/monthly_temperature_line_v1.png` | 기존 수업자료 그림 | 33기 `homework_matplotlib.ipynb`(baseline-33) 셀 7 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_matplotlib.ipynb` 셀 12에서 사용 |
+| `homework_matplotlib/monthly_rainfall_bar_v1.png` | 기존 수업자료 그림 | 33기 `homework_matplotlib.ipynb`(baseline-33) 셀 9 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_matplotlib.ipynb` 셀 15에서 사용 |
+| `homework_matplotlib/math_english_boxplot_v1.png` | 기존 수업자료 그림 | 33기 `homework_matplotlib.ipynb`(baseline-33) 셀 11 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_matplotlib.ipynb` 셀 18에서 사용 |
+| `homework_matplotlib/math_score_hist_v1.png` | 기존 수업자료 그림 | 33기 `homework_matplotlib.ipynb`(baseline-33) 셀 13 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_matplotlib.ipynb` 셀 21에서 사용 |
+| `homework_matplotlib/math_english_scatter_v1.png` | 기존 수업자료 그림 | 33기 `homework_matplotlib.ipynb`(baseline-33) 셀 15 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_matplotlib.ipynb` 셀 24에서 사용 |
+| `homework_plot_250508/titanic_class_pie_target_v1.png` | 기존 수업자료 그림 | 39기 교재 보완 커밋(d4b2226, 2026-10-13)에서 처음 들어온 Matplotlib 그림, 만든 사람과 원출처 미확인. `homework_plot_250508.ipynb` 셀 7에서 사용 |
+| `homework_plot_250508/titanic_group_rate_target_v1.png` | 기존 수업자료 그림 | 39기 교재 보완 커밋(d4b2226, 2026-10-13)에서 처음 들어온 Matplotlib 그림, 만든 사람과 원출처 미확인. `homework_plot_250508.ipynb` 셀 10에서 사용 |
+| `homework_seaborn/survived_count_v1.png` | 기존 수업자료 그림 | 33기 `homework_seaborn.ipynb`(baseline-33) 셀 4 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_seaborn.ipynb` 셀 7에서 사용 |
+| `homework_seaborn/sex_survival_rate_v1.png` | 기존 수업자료 그림 | 33기 `homework_seaborn.ipynb`(baseline-33) 셀 6 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_seaborn.ipynb` 셀 10에서 사용 |
+| `homework_seaborn/class_sex_survival_rate_v1.png` | 기존 수업자료 그림 | 33기 `homework_seaborn.ipynb`(baseline-33) 셀 8 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_seaborn.ipynb` 셀 13에서 사용 |
+| `homework_seaborn/age_hist_kde_v1.png` | 기존 수업자료 그림 | 33기 `homework_seaborn.ipynb`(baseline-33) 셀 10 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_seaborn.ipynb` 셀 16에서 사용 |
+| `homework_seaborn/age_fare_scatter_v1.png` | 기존 수업자료 그림 | 33기 `homework_seaborn.ipynb`(baseline-33) 셀 12 첨부 그림을 바이트 그대로 올림, 원출처 미확인. `homework_seaborn.ipynb` 셀 19에서 사용 |
+
 ## 08_llm/08_langgraph/01_langgraph_basics
 
 | 파일 | 구분 | 출처 또는 제작 기준 |

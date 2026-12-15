@@ -93,6 +93,76 @@
       "bytes": 31393
     },
     {
+      "path": "04_data_analysis/03_data_visualization/01_matplotlib/figure_axes_components_v1.png",
+      "sha256": "6155a3946d55c3915a5f3798d23325207f311525c84f0578ecb8b27c04c3a4c0",
+      "bytes": 60687
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/02_matplotlib_chart/chart_types_reference_v1.png",
+      "sha256": "456ce08915701945043998cb5b61fecaee9c3a742ca6d440d6bc7e8de2f68d8e",
+      "bytes": 125886
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_matplotlib/math_english_boxplot_v1.png",
+      "sha256": "946413a188e29e3f99b972dbe268010fb3761a6581602f277f2c5db056cca60b",
+      "bytes": 13767
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_matplotlib/math_english_scatter_v1.png",
+      "sha256": "9b77bfa5d00f4f6890ee0cd428db58104d34b3993b011776bac196a265aab609",
+      "bytes": 23377
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_matplotlib/math_score_hist_v1.png",
+      "sha256": "08655c2e1e2fde0958aac7cc9b481df58696d63c5aa90e470108680e01e3021a",
+      "bytes": 17682
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_matplotlib/monthly_rainfall_bar_v1.png",
+      "sha256": "3b64d28c45bbc63da1f4a3b476f560448966ca7cb76e86792ba993ba72ad218d",
+      "bytes": 26216
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_matplotlib/monthly_temperature_line_v1.png",
+      "sha256": "da464e8c263dc4510b407beaeaf3ec010e000599c0cc2b3b1606a5bd53f23ef3",
+      "bytes": 32072
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_plot_250508/titanic_class_pie_target_v1.png",
+      "sha256": "697afe4d2c943b0be7569d606dbc8f18c6b652e9de5908da219a2c64440c2658",
+      "bytes": 66951
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_plot_250508/titanic_group_rate_target_v1.png",
+      "sha256": "779ea1d78944b33aed7c4975ed124da4215469d298d133d104596c4c62ec787a",
+      "bytes": 70615
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_seaborn/age_fare_scatter_v1.png",
+      "sha256": "e4e71e9c8919cb6c40b4c3eb4b0dd1d830edbdf65f02a73055efc6b86613e0c9",
+      "bytes": 81174
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_seaborn/age_hist_kde_v1.png",
+      "sha256": "19a04374fd91a2bd30281667196e0998ced91cbb9e16dc4681d0b4d7e6d0fcb2",
+      "bytes": 31016
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_seaborn/class_sex_survival_rate_v1.png",
+      "sha256": "d24f8df4f88987ba39b02150f49bab1091a325d62305295b067eaa8954dbe03d",
+      "bytes": 22800
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_seaborn/sex_survival_rate_v1.png",
+      "sha256": "a93a9bef002fc9b3cceee8af0011b8cc5a6557b8071664cd8e08b9d550172518",
+      "bytes": 15145
+    },
+    {
+      "path": "04_data_analysis/03_data_visualization/homework_seaborn/survived_count_v1.png",
+      "sha256": "60c4b9879894b9c738df3a18b26216bfc0646ace6fe5317836915ef89f5e45df",
+      "bytes": 16370
+    },
+    {
       "path": "08_llm/08_langgraph/01_langgraph_basics/02_official_single_node_graph.png",
       "sha256": "3cfb942b1d9b3c339b1b9e8cdc9ce9d9fc012b03f81e4466034e533b0d2d6ad1",
       "bytes": 9505
