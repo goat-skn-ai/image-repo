@@ -85,3 +85,226 @@
 | `06_stable_diffusion_batch_output.png` | 원본 교안 실행 결과 | `09_multimodal/00_origin/04_image_generation/02_stable_diffusion.ipynb`의 3개 prompt 배치 실행 결과를 원본 출력에서 추출 |
 
 공식 이미지와 상표의 권리는 각 원저작자에게 있다. 공식 문서를 바탕으로 제작한 교안용 도식은 해당 개념을 수업 코드 흐름에 맞게 재구성한 자료이다.
+
+## 05_machine_learning/01_ml_overview
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_scikit_learn_workflow/sklearn_algorithm_cheat_sheet_v1.png` | 외부 공식 문서 그림 | scikit-learn 1.3 문서 `https://scikit-learn.org/1.3/_static/ml_map.png`를 바이트 그대로 올림. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `02_classification_overview_knn/fish_5z0jBB_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/5z0jBB+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
+| `02_classification_overview_knn/fish_C8jz9h_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/C8jz9h+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
+| `02_classification_overview_knn/fish_CcYfbX_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/CcYfbX+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
+| `02_classification_overview_knn/fish_FaQ4RH_v1.jpeg` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/FaQ4RH+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 10에서 사용 |
+| `02_classification_overview_knn/fish_JvhJwh_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/JvhJwh+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
+| `02_classification_overview_knn/fish_NNWlsh_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/NNWlsh+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
+| `02_classification_overview_knn/fish_NmXwPX_v1.jpeg` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/NmXwPX+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 10에서 사용 |
+| `02_classification_overview_knn/iris_three_species_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/4egoon+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 81에서 사용 |
+| `02_classification_overview_knn/output_02_classification_overview_knn_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `01_ml_overview` 교안 861줄에서 사용 |
+| `02_classification_overview_knn/output_02_classification_overview_knn_33_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `01_ml_overview` 교안 1201줄에서 사용 |
+| `02_classification_overview_knn/output_02_classification_overview_knn_43_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `01_ml_overview` 교안 1442줄에서 사용 |
+| `02_classification_overview_knn/output_02_classification_overview_knn_53_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `01_ml_overview` 교안 1669줄에서 사용 |
+| `notion/notion_ai_overview_01_v1.png` | 기존 수업자료 그림 | Notion 「인공지능 개요」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `01_ml_overview` 교안 53줄에서 사용 |
+| `notion/notion_ai_overview_02_v1.png` | 기존 수업자료 그림 | Notion 「인공지능 개요」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `01_ml_overview` 교안 55줄에서 사용 |
+| `notion/notion_ml_model_classification_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 분류」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `01_ml_overview` 교안 443줄에서 사용 |
+| `notion/notion_ml_overview_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 개요」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `01_ml_overview` 교안 1455줄에서 사용 |
+| `notion/notion_ml_overview_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 개요」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `01_ml_overview` 교안 1460줄에서 사용 |
+
+## 05_machine_learning/02_regression
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_preprocessing_feature_engineering/output_01_preprocessing_feature_engineering_25_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1160줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_21_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1849줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_25_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1948줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_30_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 2120줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_45_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 2589줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_60_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3099줄에서 사용 |
+| `02_regression_overview_knn/output_02_regression_overview_knn_8_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1468줄에서 사용 |
+| `02_regression_overview_knn/polynomial_degree_fit_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/4j93wE+`의 그림과 바이트가 같음, 원출처 미확인. `02_regression_overview_knn.ipynb` 칸 56에서 사용 |
+| `03_linear_regression/output_03_linear_regression_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3439줄에서 사용 |
+| `03_linear_regression/output_03_linear_regression_28_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3810줄에서 사용 |
+| `03_linear_regression/output_03_linear_regression_31_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3869줄에서 사용 |
+| `04_regularized_linear_model/output_04_regularized_linear_model_30_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5234줄에서 사용 |
+| `05_gradient_descent/gradient_descent_loss_curve_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/0vERpX+`의 그림과 바이트가 같음, 원출처 미확인. `02_regression` 교안 5269줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_11_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5773줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_11_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5775줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_11_3_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5784줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5926줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5928줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5930줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_3_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5932줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_4_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5934줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_5_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5936줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_6_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5938줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_7_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5940줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_8_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5942줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_13_9_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5944줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6093줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6095줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6097줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_3_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6099줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_4_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6101줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_5_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6103줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_6_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6105줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_7_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6107줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_8_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6109줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_15_9_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6111줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_5_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5444줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5656줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5658줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5660줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_3_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5662줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_4_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5664줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_5_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5666줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_6_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5668줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_7_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5670줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_8_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5672줄에서 사용 |
+| `05_gradient_descent/output_05_gradient_descent_9_9_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5674줄에서 사용 |
+| `notion/notion_ml_model_regression_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 2066줄에서 사용 |
+| `notion/notion_ml_model_regression_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 128줄에서 사용 |
+| `notion/notion_ml_model_regression_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 132줄에서 사용 |
+| `notion/notion_ml_model_regression_04_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 2747줄에서 사용 |
+| `notion/notion_ml_model_regression_05_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 2790줄에서 사용 |
+| `notion/notion_ml_model_regression_06_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 498줄에서 사용 |
+| `notion/notion_ml_model_regression_07_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 261줄에서 사용 |
+| `notion/notion_ml_model_regression_08_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 5555줄에서 사용 |
+| `notion/notion_ml_model_regression_09_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 5688줄에서 사용 |
+| `notion/notion_ml_model_regression_10_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 271줄에서 사용 |
+| `notion/notion_ml_model_regression_11_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 350줄에서 사용 |
+| `notion/notion_ml_model_regression_12_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 회귀」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `02_regression` 교안 353줄에서 사용 |
+| `practice_01_simple_linear_regression/02_regression_01_simple_linear_regression_1220af7e9865d6a6_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6398줄에서 사용 |
+| `practice_02_multiple_linear_regression/02_regression_02_multiple_linear_regression_e6d4478253b9032b_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 6689줄에서 사용 |
+| `practice_03_regularized_linear_regression/02_regression_03_regularized_linear_regression_cb20d255d973654c_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 7004줄에서 사용 |
+| `practice_04_gradient_descent/02_regression_04_gradient_descent_314ea9bc1c9bb222_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 7301줄에서 사용 |
+| `practice_04_gradient_descent/02_regression_04_gradient_descent_314ea9bc1c9bb222_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 7303줄에서 사용 |
+
+## 05_machine_learning/03_classification_logistic_regression
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_logistic_regression/linear_vs_logistic_regression_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/tTdKdt+`의 그림과 바이트가 같음, 원출처 미확인. `01_logistic_regression.ipynb` 칸 5에서 사용 |
+| `01_logistic_regression/output_01_logistic_regression_8_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `03_classification_logistic_regression` 교안 613줄에서 사용 |
+| `notion/notion_ml_model_classification_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 분류」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `03_classification_logistic_regression` 교안 42줄에서 사용 |
+| `notion/notion_ml_model_classification_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 분류」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `03_classification_logistic_regression` 교안 1162줄에서 사용 |
+| `notion/notion_ml_model_classification_04_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 분류」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `03_classification_logistic_regression` 교안 1197줄에서 사용 |
+| `practice_01_logistic_regression/03_classification_logistic_regression_01_logistic_regression_aef165102897573c_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `03_classification_logistic_regression` 교안 2494줄에서 사용 |
+| `practice_02_odds_ratio/03_classification_logistic_regression_02_odds_ratio_5431d36c_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `03_classification_logistic_regression` 교안 2858줄에서 사용 |
+
+## 05_machine_learning/04_decision_tree_svm
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 702줄에서 사용 |
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_23_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 900줄에서 사용 |
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_30_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 1089줄에서 사용 |
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_37_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 1251줄에서 사용 |
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_46_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 1513줄에서 사용 |
+| `01_decision_tree_classifier/output_01_decision_tree_classifier_48_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 1564줄에서 사용 |
+| `02_decision_tree_regressor/output_02_decision_tree_regressor_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 2028줄에서 사용 |
+| `03_svc/output_03_svc_22_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 2584줄에서 사용 |
+| `03_svc/output_03_svc_24_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 2733줄에서 사용 |
+| `04_svr/attachment_04_svr_1_8020aa92_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림을 파일로 저장한 것, 원출처 미확인. `04_decision_tree_svm` 교안 2957줄에서 사용 |
+| `04_svr/output_04_svr_10_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 3237줄에서 사용 |
+| `04_svr/output_04_svr_6_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 3047줄에서 사용 |
+| `04_svr/output_04_svr_8_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 3137줄에서 사용 |
+| `notion/notion_ml_model_decision_tree_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 결정 트리」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 41줄에서 사용 |
+| `notion/notion_ml_model_decision_tree_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 결정 트리」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 658줄에서 사용 |
+| `notion/notion_ml_model_svm_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 서포트 벡터 머신」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 168줄에서 사용 |
+| `notion/notion_ml_model_svm_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 서포트 벡터 머신」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 2328줄에서 사용 |
+| `notion/notion_ml_model_svm_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 서포트 벡터 머신」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 2653줄에서 사용 |
+| `notion/notion_ml_model_svm_04_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 서포트 벡터 머신」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `04_decision_tree_svm` 교안 2848줄에서 사용 |
+| `practice_01_decision_tree_pre_pruning/output_01_decision_tree_pre_pruning_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4085줄에서 사용 |
+| `practice_01_decision_tree_pre_pruning/output_01_decision_tree_pre_pruning_20_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4278줄에서 사용 |
+| `practice_02_svc/output_02_svc_10_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4664줄에서 사용 |
+| `practice_02_svc/output_02_svc_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4769줄에서 사용 |
+| `practice_02_svc/output_02_svc_16_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4877줄에서 사용 |
+| `practice_02_svc/output_02_svc_18_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4992줄에서 사용 |
+| `practice_03_svr/output_03_svr_12_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 5406줄에서 사용 |
+
+## 05_machine_learning/05_ensemble
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `02_bagging_random_forest/output_02_bagging_random_forest_10_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 6242줄에서 사용 |
+| `02_bagging_random_forest/output_02_bagging_random_forest_18_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 1715줄에서 사용 |
+| `02_bagging_random_forest/output_02_bagging_random_forest_26_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 2017줄에서 사용 |
+| `03_boosting/attachment_03_boosting_1_b7d4f8e4_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림을 파일로 저장한 것, 원출처 미확인. `05_ensemble` 교안 2140줄에서 사용 |
+| `03_boosting/output_03_boosting_20_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 2873줄에서 사용 |
+| `04_stacking/attachment_04_stacking_1_f11ff50c_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림을 파일로 저장한 것, 원출처 미확인. `05_ensemble` 교안 3010줄에서 사용 |
+| `05_xgboost_optional/attachment_05_xgboost_optional_1_65f0bb8d_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림을 파일로 저장한 것, 원출처 미확인. `05_ensemble` 교안 3636줄에서 사용 |
+| `06_lightgbm_optional/attachment_06_lightgbm_optional_1_3fb047df_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림을 파일로 저장한 것, 원출처 미확인. `05_ensemble` 교안 4444줄에서 사용 |
+| `practice_cumulative_review_02_linnerud_regression_basic/output_02_linnerud_regression_basic_8_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 7378줄에서 사용 |
+| `practice_cumulative_review_03_customer_churn_tree_ensemble_basic/output_03_customer_churn_tree_ensemble_basic_8_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 7720줄에서 사용 |
+| `practice_cumulative_review_05_used_car_model_selection_thinking/output_05_used_car_model_selection_thinking_8_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8355줄에서 사용 |
+| `practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_10_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8770줄에서 사용 |
+| `practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_4_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8574줄에서 사용 |
+
+## 05_machine_learning/06_dimensionality_reduction
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_pca_lda/dimensionality_reduction_overview_v1.png` | 기존 수업자료 그림 | 원출처 미확인. `06_dimensionality_reduction` 교안 291줄에서 사용 |
+| `01_pca_lda/dimensions_and_representation_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/knryou+`의 그림과 바이트가 같음, 원출처 미확인. `06_dimensionality_reduction` 교안 313줄에서 사용 |
+| `01_pca_lda/feature_extraction_vs_selection_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/QSgF7J+`의 그림과 바이트가 같음, 원출처 미확인. `06_dimensionality_reduction` 교안 363줄에서 사용 |
+| `01_pca_lda/output_01_pca_lda_10_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `06_dimensionality_reduction` 교안 631줄에서 사용 |
+| `01_pca_lda/output_01_pca_lda_16_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `06_dimensionality_reduction` 교안 829줄에서 사용 |
+| `01_pca_lda/output_01_pca_lda_20_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `06_dimensionality_reduction` 교안 981줄에서 사용 |
+| `01_pca_lda/output_01_pca_lda_8_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `06_dimensionality_reduction` 교안 1373줄에서 사용 |
+| `01_pca_lda/pca_lda_objectives_v1.png` | 교안용 제작 도식 | 수업자료 저장소 `assets/advanced/pca_lda_objectives.py`로 그린 그림. `01_pca_lda.ipynb` 칸 13에서 사용 |
+| `notion/notion_ml_model_dimensionality_reduction_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 866줄에서 사용 |
+| `notion/notion_ml_model_dimensionality_reduction_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 88줄에서 사용 |
+| `notion/notion_ml_model_dimensionality_reduction_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 91줄에서 사용 |
+
+## 05_machine_learning/07_unsupervised_learning
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_kmeans/clustering_algorithm_comparison_v1.png` | 외부 공식 문서 그림 | scikit-learn 1.5 문서 `https://scikit-learn.org/1.5/_images/sphx_glr_plot_cluster_comparison_001.png`를 바이트 그대로 올림. `07_unsupervised_learning` 교안 370줄에서 사용 |
+| `01_kmeans/kmeans_convergence_v1.gif` | 외부 그림 | Wikimedia Commons `https://upload.wikimedia.org/wikipedia/commons/e/ea/K-means_convergence.gif`를 바이트 그대로 올림. `01_kmeans.ipynb` 칸 3에서 사용 |
+| `01_kmeans/output_01_kmeans_10_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2949줄에서 사용 |
+| `01_kmeans/output_01_kmeans_12_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 3025줄에서 사용 |
+| `01_kmeans/output_01_kmeans_15_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 721줄에서 사용 |
+| `01_kmeans/output_01_kmeans_17_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 787줄에서 사용 |
+| `01_kmeans/output_01_kmeans_19_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 882줄에서 사용 |
+| `01_kmeans/output_01_kmeans_22_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 961줄에서 사용 |
+| `02_dbscan/dbscan_core_border_points_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/tiIr6K+`의 그림과 바이트가 같음, 원출처 미확인. `02_dbscan.ipynb` 칸 3에서 사용 |
+| `02_dbscan/dbscan_density_expansion_v1.gif` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/T3srVy+`의 그림과 바이트가 같음, 원출처 미확인. `07_unsupervised_learning` 교안 1071줄에서 사용 |
+| `02_dbscan/dbscan_vs_kmeans_v1.jpeg` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/Re9qoB+`의 그림과 바이트가 같음, 원출처 미확인. `07_unsupervised_learning` 교안 1065줄에서 사용 |
+| `02_dbscan/output_02_dbscan_11_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 1318줄에서 사용 |
+| `02_dbscan/output_02_dbscan_13_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 1392줄에서 사용 |
+| `02_dbscan/output_02_dbscan_19_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 1591줄에서 사용 |
+| `02_dbscan/output_02_dbscan_4_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 3184줄에서 사용 |
+| `02_dbscan/output_02_dbscan_6_4_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 3289줄에서 사용 |
+| `02_dbscan/output_02_dbscan_7_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 1200줄에서 사용 |
+| `03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_16_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2157줄에서 사용 |
+| `03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_16_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2159줄에서 사용 |
+| `03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_20_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2293줄에서 사용 |
+| `03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_24_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2435줄에서 사용 |
+| `03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_26_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `07_unsupervised_learning` 교안 2506줄에서 사용 |
+| `notion/notion_ml_model_unsupervised_learning_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 비지도 학습」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `07_unsupervised_learning` 교안 289줄에서 사용 |
+| `notion/notion_ml_model_unsupervised_learning_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 비지도 학습」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `07_unsupervised_learning` 교안 185줄에서 사용 |
+| `notion/notion_ml_model_unsupervised_learning_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 비지도 학습」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `07_unsupervised_learning` 교안 1002줄에서 사용 |
+
+## 05_machine_learning/08_model_performance
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `02_hyperparameter_tuning/output_02_hyperparameter_tuning_14_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `08_model_performance` 교안 1693줄에서 사용 |
+| `notion/notion_model_validation_01_v1.png` | 기존 수업자료 그림 | Notion 「모델 검증」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `08_model_performance` 교안 708줄에서 사용 |
+
+## 05_machine_learning/09_evaluation_metrics
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_classification_evaluation_metrics/output_01_classification_evaluation_metrics_22_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `09_evaluation_metrics` 교안 973줄에서 사용 |
+| `01_classification_evaluation_metrics/output_01_classification_evaluation_metrics_26_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `09_evaluation_metrics` 교안 1111줄에서 사용 |
+| `02_regression_evaluation_metrics/output_02_regression_evaluation_metrics_18_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `09_evaluation_metrics` 교안 1793줄에서 사용 |
+| `02_regression_evaluation_metrics/output_02_regression_evaluation_metrics_20_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `09_evaluation_metrics` 교안 1871줄에서 사용 |
+| `notion/notion_model_validation_02_v1.png` | 기존 수업자료 그림 | Notion 「모델 검증」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `09_evaluation_metrics` 교안 682줄에서 사용 |
+| `notion/notion_model_validation_03_v1.png` | 기존 수업자료 그림 | Notion 「모델 검증」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `09_evaluation_metrics` 교안 75줄에서 사용 |
+
+## 05_machine_learning/10_recommendation_system
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_regression_based_recommendation/output_01_regression_based_recommendation_26_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `10_recommendation_system` 교안 958줄에서 사용 |

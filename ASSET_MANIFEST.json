@@ -271,6 +271,871 @@
       "path": "09_multimodal/05_image_generation/06_stable_diffusion_batch_output.png",
       "sha256": "cd3f84633cee9768e2d6f6f81e250aed6cca15e956c0ab0a31142b061cae4c43",
       "bytes": 575596
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/sklearn_algorithm_cheat_sheet_v1.png",
+      "sha256": "138688c3a6c61a07bfbbc3b8fcf9d7b0de4bfe0bfb50c6b2bad8410d8cce86d6",
+      "bytes": 761071
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_5z0jBB_v1.png",
+      "sha256": "725b71f2169a316be1eb73327b21c4be466f392ab6532c768168e05a5056ceaa",
+      "bytes": 392893
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_C8jz9h_v1.png",
+      "sha256": "adb0cbc05b21741a78abaad15a9dba2a665bb7b806fd1a4220af22609589cfc9",
+      "bytes": 38812
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_CcYfbX_v1.png",
+      "sha256": "ff7017745fca04d50f902d5dd4ab57daf69d1edca05eac8745e3a42ed352efce",
+      "bytes": 126497
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_FaQ4RH_v1.jpeg",
+      "sha256": "c230fea86f84ebe579f7a556c0232c031ebe08dbf5c1187303a52aae429d4965",
+      "bytes": 8061
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_JvhJwh_v1.png",
+      "sha256": "f936781b2b440886e0f1b46b6c0d4c866e92d02518c59af38d3f4c567a6d7f33",
+      "bytes": 323660
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_NNWlsh_v1.png",
+      "sha256": "3c340ff2a236ee7194defb5c86c6cba90d16a3a8f04e4f485ca9ece21afae205",
+      "bytes": 36515
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/fish_NmXwPX_v1.jpeg",
+      "sha256": "8286ea251054aec44e0792f271dd4748c65875e738fa449f072beab0f954f165",
+      "bytes": 270485
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/iris_three_species_v1.png",
+      "sha256": "2527da2d06591cf96ddccc04ee85bac4d83929013087381f379a85755554a9a9",
+      "bytes": 260601
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/output_02_classification_overview_knn_14_0_v1.png",
+      "sha256": "cea4499e7efaa1c9ad4119ea562cfcff25777b372547805f23d7605ff50692f8",
+      "bytes": 21600
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/output_02_classification_overview_knn_33_0_v1.png",
+      "sha256": "4d9577cebcc916422c4f7412ddc2a73b802ed8ee48fc465e2a1d73dbe85860d9",
+      "bytes": 25262
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/output_02_classification_overview_knn_43_1_v1.png",
+      "sha256": "861c9c4fdbbd8cfb10c4fedcbd98d8629165c15147d4215d5fc7e98eb69eb079",
+      "bytes": 23784
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/output_02_classification_overview_knn_53_0_v1.png",
+      "sha256": "7139b172efb072a7e61327b10661cca1bce2ac84083de9c631e0de2ec387c4d6",
+      "bytes": 26706
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/notion/notion_ai_overview_01_v1.png",
+      "sha256": "7654fae9c95e45bb7eb5ffdd1f33b5e9c7b5a888dbb4ad9ff98bfc2f6959b997",
+      "bytes": 62134
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/notion/notion_ai_overview_02_v1.png",
+      "sha256": "6aded69eff98197741e66e78145441246cbf712fcaa6d7f065a47a7ce61d8877",
+      "bytes": 41931
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/notion/notion_ml_model_classification_01_v1.png",
+      "sha256": "a73d9e4a95b28e6bf88c3a6f33e608388e3074154a1c33ff4101fb9dd0619c4e",
+      "bytes": 55619
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/notion/notion_ml_overview_01_v1.png",
+      "sha256": "f4704e83db3c2025eef72e96f2449158ff3c67bf266837cff03dd8a1df58b8e9",
+      "bytes": 3879
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/notion/notion_ml_overview_02_v1.png",
+      "sha256": "3b5e532571f875925af675f192df5cbdf908f9e90d3f505017c660e978f3d4d3",
+      "bytes": 3171
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/output_01_preprocessing_feature_engineering_25_0_v1.png",
+      "sha256": "1d35e5c36732baf761639410289d3551b47fb86f95fd8441ecf2ad2cf99396f1",
+      "bytes": 41611
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_21_1_v1.png",
+      "sha256": "f749aec84ee64e415a771bb610d0936e6a4226cac01543ced46dc02700a63ba1",
+      "bytes": 109509
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_25_1_v1.png",
+      "sha256": "111c066568a67e13c398b58aaca97bb504f87ce29b18e6ab48d63b7b0846601a",
+      "bytes": 16868
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_30_1_v1.png",
+      "sha256": "a831e5fe77df35e6f765331172639ed3d6fd6a76affec41363f21742742582e7",
+      "bytes": 23433
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_45_1_v1.png",
+      "sha256": "3428252c631625a6cbb60aaf29a02936d63314da7890d7d9577c00d21cc9e44b",
+      "bytes": 30900
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_60_1_v1.png",
+      "sha256": "caf58feec4d94342881cff4bf3521eacc3e1d8fdc39a89601397ff53934a40a8",
+      "bytes": 23003
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/output_02_regression_overview_knn_8_0_v1.png",
+      "sha256": "7b09afce5fa27500f7296aee6c7ce0c7254bb6bdf06003a9afc31a3a920917be",
+      "bytes": 17868
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/polynomial_degree_fit_v1.png",
+      "sha256": "4bbe5444f824db6703ce0385b0957bf796c986465a2484950141503ca3b8b605",
+      "bytes": 17537
+    },
+    {
+      "path": "05_machine_learning/02_regression/03_linear_regression/output_03_linear_regression_14_0_v1.png",
+      "sha256": "02fb68efb6dfaf5b6e4396a11cefc46d7cb86353c26f01abe336d403b68a3f4e",
+      "bytes": 284756
+    },
+    {
+      "path": "05_machine_learning/02_regression/03_linear_regression/output_03_linear_regression_28_0_v1.png",
+      "sha256": "99ecf2692e321c4469cae95208af159252fb63a74573e30df94b582d7e59c963",
+      "bytes": 22974
+    },
+    {
+      "path": "05_machine_learning/02_regression/03_linear_regression/output_03_linear_regression_31_0_v1.png",
+      "sha256": "bbbed044130fe2c4e08e9ca518c0468e0379e752f465d282e9f135dd2b846a0d",
+      "bytes": 22099
+    },
+    {
+      "path": "05_machine_learning/02_regression/04_regularized_linear_model/output_04_regularized_linear_model_30_1_v1.png",
+      "sha256": "1992cf0ae75971e95ac45ceecf8307f6bce54e3776f113914027798955e56023",
+      "bytes": 79625
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/gradient_descent_loss_curve_v1.png",
+      "sha256": "5d2aa982eec70e6e1a1eb3ad82a382a368d4a9c05f13e63ffa2f96e8baa586ad",
+      "bytes": 31927
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_11_0_v1.png",
+      "sha256": "596f1028006418b5579a7dd3738129a21fc83e18c8b962d38a6bc5e19e1cb5b5",
+      "bytes": 25431
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_11_1_v1.png",
+      "sha256": "6144e1fd6447b5dd8d8df8437f1d557089fd9542301af9f91103a3efd032ebab",
+      "bytes": 13255
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_11_3_v1.png",
+      "sha256": "49d727027f52621af32586863acfec467c3756e225d26cce78d38a50389139b8",
+      "bytes": 28377
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_0_v1.png",
+      "sha256": "55b642d16eb3c5889dda132eb00c48b59d77d7bbb766b2fa54b72377cb5142ae",
+      "bytes": 8479
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_1_v1.png",
+      "sha256": "9d104a544a472b441dbeaae65f8dc1277a42064d893c84f12dbb47fe223d159b",
+      "bytes": 12454
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_2_v1.png",
+      "sha256": "070c60829f954531ce4ea708db06e57d07c3cad83b965e490ab52f7d9e89667f",
+      "bytes": 10940
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_3_v1.png",
+      "sha256": "3ae1d0eff286651aafccf8d616531defd9f0d3e7a3ffcd42c2d3c1c0f09b5580",
+      "bytes": 10408
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_4_v1.png",
+      "sha256": "55064c4eb4876ffc8484f2b32e561229569a8f6492cc94ba285a602d43d7e5ed",
+      "bytes": 10355
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_5_v1.png",
+      "sha256": "5fe5111d08a160499872b4fe0adc6eabf2daa35505e3a6ad44308404d29122e2",
+      "bytes": 11179
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_6_v1.png",
+      "sha256": "5aaf6794b536dcb3437c467831eca633701bfa8af1ef1c8d92b44da2ddface91",
+      "bytes": 11073
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_7_v1.png",
+      "sha256": "50a68c82bf22b554025322a406f8c6847648a2453b1305f740dc4d885d3b3fe2",
+      "bytes": 11013
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_8_v1.png",
+      "sha256": "b811992f1cfb800bf460d91f1d9a3c26d67f46050536582b795ffd2e10fe6871",
+      "bytes": 10281
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_13_9_v1.png",
+      "sha256": "cacf454e86e9ec893f85bd9cd26a7c3436e925c2a51cfef02a7d7e6b4da1246c",
+      "bytes": 12512
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_0_v1.png",
+      "sha256": "fec08ce6997a7b09ef2e1c0958ff09568c0b9e2c847835200db9f2b65603e3fc",
+      "bytes": 7493
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_1_v1.png",
+      "sha256": "b136b9c6f7decd46120807ea4be60b7e8a958e876b4153e95c469bd0f9d7be92",
+      "bytes": 11906
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_2_v1.png",
+      "sha256": "102899d174154347b8a3c4bd55ac3f8ee21ac9bce118c5c477ad32a1cd1321a3",
+      "bytes": 10088
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_3_v1.png",
+      "sha256": "75ab9a1205969e52975edf5044856ad352da233c1ac5274633f9cfe856825abb",
+      "bytes": 10465
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_4_v1.png",
+      "sha256": "7f7c7445fad848b64c5f2f4919dd47c6fb97c11ec0cc48708c381cb97d667386",
+      "bytes": 11869
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_5_v1.png",
+      "sha256": "c5989154ff81956f3d9f36f2e743da7795ffab6b53b1296b040c80e6e516e7be",
+      "bytes": 10529
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_6_v1.png",
+      "sha256": "5735feb2a0b0a42126007f15c45e2187845852c3d83860cb80f1c2974aeb3cf0",
+      "bytes": 10462
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_7_v1.png",
+      "sha256": "9ccd1e3d9a0e55701b285d222e2a6cc89a8e1bf45545d80cf18c5e2a97492775",
+      "bytes": 10500
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_8_v1.png",
+      "sha256": "d2a49a68f3dc2808aef3882a3a53e305c8fe78cca8ad964980cac31c1ac00d57",
+      "bytes": 10402
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_15_9_v1.png",
+      "sha256": "f449f2ac2735eb5c5ac044a07c1dd6bbf95b252ebb6db668e9c6222e2755f1a1",
+      "bytes": 10482
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_5_0_v1.png",
+      "sha256": "1c5cbf175949f7167f34259bb9adeb00def9cb6b9d5073aed62fbb87eaaf8c8d",
+      "bytes": 18824
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_0_v1.png",
+      "sha256": "8f98665f12735569455aba8e412ce9b99fbb92f1ee016d0ed5414ff482a90c7f",
+      "bytes": 11466
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_1_v1.png",
+      "sha256": "9dec59df813020af4b22b6496c15a97804b66252a3ccc7c488b06c6d4e211ae4",
+      "bytes": 13449
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_2_v1.png",
+      "sha256": "a1a3b1016e904658eec878f31cfaee97266812d60a2c886aff2f420dffbba906",
+      "bytes": 14474
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_3_v1.png",
+      "sha256": "010044f5ea5f8a93d1fa205feb9b7d26b73faa0027e55b520f4f8db6485d77a8",
+      "bytes": 14532
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_4_v1.png",
+      "sha256": "275b06cf15f9d1d875f2de164a1dcca97d7186f0e0705c4ed4582e5d121df017",
+      "bytes": 14369
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_5_v1.png",
+      "sha256": "460d8627b0804f83779f388685aa9bd918a0ae4aa1e946a7cdb38bc31cdcbbbe",
+      "bytes": 14524
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_6_v1.png",
+      "sha256": "b7a0d01e69c8b2cec3f0195068a5771479950c7a3df6037aeff2c47589a7edb4",
+      "bytes": 13333
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_7_v1.png",
+      "sha256": "9cf585d3118c321f178d98a15bebb19bbd4154df20112808986d9eed6184618a",
+      "bytes": 14386
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_8_v1.png",
+      "sha256": "6271f99527f1bd3ccae3ca67ea756d177af732b7119319dff3877867f52d199c",
+      "bytes": 14570
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/output_05_gradient_descent_9_9_v1.png",
+      "sha256": "eb109956cc30088ae7dac3d612e48d595d29cfe92101fca5f0547aac6f6343b9",
+      "bytes": 14390
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_01_v1.png",
+      "sha256": "ae550aa3d00e9e73976f27ab3cbeb3bc74290b248ee7a1fb3d0a07da387fca22",
+      "bytes": 24984
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_02_v1.png",
+      "sha256": "40bf77794b84b0b335926de4611b51e438bc43459bfb00783a77aec1ab2901c0",
+      "bytes": 6729
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_03_v1.png",
+      "sha256": "91c04ba7ab6f2faf3058396c3e2bae2f6c842d121eed3f708926bb07fbc2e0be",
+      "bytes": 7688
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_04_v1.png",
+      "sha256": "d84f41e99c0afb251ccb058be066e0f102eb94f9b632f3b74d56c0c536a92f87",
+      "bytes": 36298
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_05_v1.png",
+      "sha256": "614c409b0ec8a1bd24ce2fd348e5edc031397f8e4b81a3ea4a3fc623e1647758",
+      "bytes": 124489
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_06_v1.png",
+      "sha256": "d954e159f1b6d84314e9545bc6de6cdb372bb0f30dbd800113148338ce7a065e",
+      "bytes": 58284
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_07_v1.png",
+      "sha256": "426ab2f1bdcd966c0e2b939ecffddf146365819cc07f72ef48d0ce88838c173d",
+      "bytes": 47510
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_08_v1.png",
+      "sha256": "2e72d06081e586b38bcb89f6d379512bb29ccb737f6523ca25156c7821d59469",
+      "bytes": 196741
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_09_v1.png",
+      "sha256": "028a0385f73a767cd64af9e6de4bfb1aa0a8313595225bba0181019cca42217c",
+      "bytes": 281909
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_10_v1.png",
+      "sha256": "81217d976ecf962ca48db24865c378c73388bbdeb5dd2d049276b0f27b1cf4be",
+      "bytes": 204355
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_11_v1.png",
+      "sha256": "38bc8b7af87461f7b1f9532b3364dfc174ea4fa73c7a77a9ef8951b071af41d5",
+      "bytes": 23497
+    },
+    {
+      "path": "05_machine_learning/02_regression/notion/notion_ml_model_regression_12_v1.png",
+      "sha256": "44b155c44126a04ec976b9a69dd48b3f2467bb37a6116751e58b21497cc180be",
+      "bytes": 27025
+    },
+    {
+      "path": "05_machine_learning/02_regression/practice_01_simple_linear_regression/02_regression_01_simple_linear_regression_1220af7e9865d6a6_0_v1.png",
+      "sha256": "5013291a98999bebbbf5ab225a0c58690ac6d666ba2c1819fda602c5a44ee0bc",
+      "bytes": 62726
+    },
+    {
+      "path": "05_machine_learning/02_regression/practice_02_multiple_linear_regression/02_regression_02_multiple_linear_regression_e6d4478253b9032b_0_v1.png",
+      "sha256": "70be0eca84b46b6137cc3265807d59902026a1ad982a56a9abb9b1cab9a9d8f1",
+      "bytes": 14893
+    },
+    {
+      "path": "05_machine_learning/02_regression/practice_03_regularized_linear_regression/02_regression_03_regularized_linear_regression_cb20d255d973654c_0_v1.png",
+      "sha256": "cd5876066bd3234b1d0d68e869e99bf13fc2bc0ba879ffefc86c339b1017a90a",
+      "bytes": 25733
+    },
+    {
+      "path": "05_machine_learning/02_regression/practice_04_gradient_descent/02_regression_04_gradient_descent_314ea9bc1c9bb222_0_v1.png",
+      "sha256": "b10743f63eb37754163a8aba38b22fd1c4e0aa15b25db2840950b5d1dd231763",
+      "bytes": 14325
+    },
+    {
+      "path": "05_machine_learning/02_regression/practice_04_gradient_descent/02_regression_04_gradient_descent_314ea9bc1c9bb222_1_v1.png",
+      "sha256": "edb3627a8e6aa094fc035515c3725c0527e912fca46c268686b626beceb57ab2",
+      "bytes": 55974
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/01_logistic_regression/linear_vs_logistic_regression_v1.png",
+      "sha256": "0d0cea6f07b7ed01c0a79a67a3528241fcd48f15aa5c8284353dc45f5f82423d",
+      "bytes": 5447
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/01_logistic_regression/output_01_logistic_regression_8_0_v1.png",
+      "sha256": "9a8d37a6f0738529c9c9fbfcf0f0e1fe17cca4ed8b7250b7012aa970376e7bd8",
+      "bytes": 15584
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/notion/notion_ml_model_classification_02_v1.png",
+      "sha256": "f8278201f07240e364245382fb7eac7391c1e734ecbc26b1645552ef1263f4ba",
+      "bytes": 49161
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/notion/notion_ml_model_classification_03_v1.png",
+      "sha256": "e29ec81ad2bff109383c7ca1385a2f09cd1fff2a1592818fea603ec7f946d015",
+      "bytes": 107776
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/notion/notion_ml_model_classification_04_v1.png",
+      "sha256": "a189ac448346b2493f46080ff5f7d90854307ea21040f5ed622cb99523b651c9",
+      "bytes": 10153
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/practice_01_logistic_regression/03_classification_logistic_regression_01_logistic_regression_aef165102897573c_0_v1.png",
+      "sha256": "1e730c34ec84001014618a57513751d5f5c6156d9fc857f41177265f1d35f3c5",
+      "bytes": 11847
+    },
+    {
+      "path": "05_machine_learning/03_classification_logistic_regression/practice_02_odds_ratio/03_classification_logistic_regression_02_odds_ratio_5431d36c_0_v1.png",
+      "sha256": "b92630951723175e6aef48869b6e80b9fe4dbfbfc9b6ffa30110322eca2f28a2",
+      "bytes": 11810
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_14_0_v1.png",
+      "sha256": "8270a59aeb5ab27579300ca4058faf6a6d9bfdbc3e87226ebbb69eaf767a565b",
+      "bytes": 95256
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_23_0_v1.png",
+      "sha256": "6b9fa197fc4fc6a769bab07299c3e67698de050aabe0449da54ddf3b355fbe64",
+      "bytes": 93345
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_30_0_v1.png",
+      "sha256": "257306d59f3f9cfa52004e1dafe5a6152510b73e2170ff1205dad7505cd38c87",
+      "bytes": 86749
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_37_0_v1.png",
+      "sha256": "02a205ae914f3c3b72ddf994786530d4dbe137b6282e8cd3fc2817111c23e90a",
+      "bytes": 10195
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_46_0_v1.png",
+      "sha256": "6e4a53ab96b621ce4358bb82e35642ba642c8b81d7cb7dc6354956422f582f22",
+      "bytes": 74394
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/01_decision_tree_classifier/output_01_decision_tree_classifier_48_0_v1.png",
+      "sha256": "0b73eefbbe120cab1d17762d64992d73df49e2f1e7e9aa27ba9871b918686f8a",
+      "bytes": 15573
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/02_decision_tree_regressor/output_02_decision_tree_regressor_14_0_v1.png",
+      "sha256": "06c5a42b76c0832e6df1860526bf97e3d90dbfb40dff114e140336bb7c7cf038",
+      "bytes": 76863
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/03_svc/output_03_svc_22_0_v1.png",
+      "sha256": "3be0666906716e1df9707f5c5dd602c1cd7ee13ab0239f8e26554c29d6d1d39b",
+      "bytes": 51760
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/03_svc/output_03_svc_24_0_v1.png",
+      "sha256": "3126f29b48db929b7a44b81ce28f57048497060e49141ca302530ef1a1535c56",
+      "bytes": 228788
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/04_svr/attachment_04_svr_1_8020aa92_v1.png",
+      "sha256": "ddbe9913a7887a8fdfe12a46c171dc4d1450a3ef4cdaeaaa2a3c61cce49a99e0",
+      "bytes": 237945
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/04_svr/output_04_svr_10_0_v1.png",
+      "sha256": "97ea91b203e2b5dcf7e25e7d78f1e669dedb03d9ea37937c9ef706e64b59875d",
+      "bytes": 44425
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/04_svr/output_04_svr_6_0_v1.png",
+      "sha256": "a98deaf36d089d8a0aadfc677233e06ab8604995d5fc859a64e26b58f8c8b021",
+      "bytes": 15452
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/04_svr/output_04_svr_8_0_v1.png",
+      "sha256": "6f1bc12c04a9255ae064e9844c290ec05c7aa960fba86c621682c449140b00e8",
+      "bytes": 61374
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_decision_tree_01_v1.png",
+      "sha256": "34ffb86c8f35d39c30852a53fdbd2ad88f6e49011bd037774f7761e1a87b3be8",
+      "bytes": 6484
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_decision_tree_02_v1.png",
+      "sha256": "cb24ab24de8e31e209112f0f5e9245f04213fb5e5a651edaf4c7fb2ff819a70a",
+      "bytes": 125399
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_svm_01_v1.png",
+      "sha256": "176e59b72ace22f420b866f93ad951f62636f2ae991242f826748ea1bbdbd8c5",
+      "bytes": 519454
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_svm_02_v1.png",
+      "sha256": "43107c491e59711a84a9e52b3de0a2c6fd7fe0c8e2f30f360433226a6e78212f",
+      "bytes": 49001
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_svm_03_v1.png",
+      "sha256": "6d649d18ccbc5d28204f4938180143693acbfb1be5f0e6a579dba01d066b0e2e",
+      "bytes": 49512
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/notion/notion_ml_model_svm_04_v1.png",
+      "sha256": "b7cdb833246359f581ee7a7c13d0049191dd2f439060e24e1605a4547cf5f0ff",
+      "bytes": 44697
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_01_decision_tree_pre_pruning/output_01_decision_tree_pre_pruning_14_0_v1.png",
+      "sha256": "f637165a9b9f88186a70c75b945d4886f563d2f0c2a9eaafbd1631ce6e0cc23b",
+      "bytes": 55049
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_01_decision_tree_pre_pruning/output_01_decision_tree_pre_pruning_20_1_v1.png",
+      "sha256": "71df7d4a26fb78710f0e636a800b8bad0abc7a9949696842fa6447cfe78f7c23",
+      "bytes": 27920
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_02_svc/output_02_svc_10_0_v1.png",
+      "sha256": "da2156fc031e4e424749f214f0acc58cbd8d5a275e5b0e5489e4e7858080de5e",
+      "bytes": 42177
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_02_svc/output_02_svc_14_0_v1.png",
+      "sha256": "8c2ee71a3fe0206f9e3765884f96ee64b6a94bb061d54de20a8e9b7d4ea44daa",
+      "bytes": 22372
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_02_svc/output_02_svc_16_1_v1.png",
+      "sha256": "bcae36f868483a3bb624f4d6d6d12af56bec3bb28d699371aa2d02072041fa05",
+      "bytes": 149114
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_02_svc/output_02_svc_18_1_v1.png",
+      "sha256": "17b454c19f62d0f213b18f5e2f63076403d8d473e1bc92a740dafd6a0662b5ba",
+      "bytes": 130758
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/practice_03_svr/output_03_svr_12_1_v1.png",
+      "sha256": "3225b4df4edfb31e2dfc01a68a2938b0fe3913363ac0da21a4896533000e1319",
+      "bytes": 36978
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/02_bagging_random_forest/output_02_bagging_random_forest_10_2_v1.png",
+      "sha256": "95ecc6b84774728c620b4e35bd7ade8dd8ac6e8840fc787b645f0b5fe6839525",
+      "bytes": 28563
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/02_bagging_random_forest/output_02_bagging_random_forest_18_1_v1.png",
+      "sha256": "9084e76828f950f13fc076afc3dea44c1d345eb4f190536f360d6ec6e3dceb72",
+      "bytes": 28041
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/02_bagging_random_forest/output_02_bagging_random_forest_26_1_v1.png",
+      "sha256": "b6cd09352db29eb668ec6be5483ffe3efd78ec853ceaa3f170867b8e7242ddfe",
+      "bytes": 20393
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/03_boosting/attachment_03_boosting_1_b7d4f8e4_v1.png",
+      "sha256": "8f8567e79205f11db1dafd66d866deb7535681ff98149e890a3c7aefd09a74d5",
+      "bytes": 1756230
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/03_boosting/output_03_boosting_20_1_v1.png",
+      "sha256": "7d0a79142b0f60eaf23afd4a832f66ec6edc9535f3ee7e029cfc14d402bfafea",
+      "bytes": 27810
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/04_stacking/attachment_04_stacking_1_f11ff50c_v1.png",
+      "sha256": "f25d57fc5fb4c13001d89f4d0a5480240131282f28812b08c7710890af8606ee",
+      "bytes": 1707580
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/05_xgboost_optional/attachment_05_xgboost_optional_1_65f0bb8d_v1.png",
+      "sha256": "b318ae26edb3eebbedc97e0cebab48099afddf6bc8f2ad649fbe7230e78c53d0",
+      "bytes": 1702510
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/06_lightgbm_optional/attachment_06_lightgbm_optional_1_3fb047df_v1.png",
+      "sha256": "6064fd2b6a464976e4f812c39762dcc989de00a7ef2c3c19ac34b8fd9faba7c6",
+      "bytes": 1630087
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/practice_cumulative_review_02_linnerud_regression_basic/output_02_linnerud_regression_basic_8_1_v1.png",
+      "sha256": "b86c818cac8c8368384d7787b3e1d6f5da454d94f51fcf9a6f8c7c588864cb19",
+      "bytes": 21967
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/practice_cumulative_review_03_customer_churn_tree_ensemble_basic/output_03_customer_churn_tree_ensemble_basic_8_2_v1.png",
+      "sha256": "6241ff4cdc08f58e8e0848905660863667d154ec6802c4e08f2544f5b6b8a4ac",
+      "bytes": 19261
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/practice_cumulative_review_05_used_car_model_selection_thinking/output_05_used_car_model_selection_thinking_8_1_v1.png",
+      "sha256": "4635dd6821b85ce25fc73df90fad56cbda01720a5b58477570972e316b8969b4",
+      "bytes": 33395
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_10_1_v1.png",
+      "sha256": "8e4ee33210256c97960249a05f9d036d338577b4b263421a11e43745b69dde33",
+      "bytes": 11975
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_4_2_v1.png",
+      "sha256": "3ab14332912ceb0ef691299b2f970c314fd21bf0e7e06762c2f7b49f7f8999a0",
+      "bytes": 2915
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/dimensionality_reduction_overview_v1.png",
+      "sha256": "c95cc783aee9d4507a138251dbf990d56c4b4d19bfafdb759a854d817ca870a9",
+      "bytes": 80873
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/dimensions_and_representation_v1.png",
+      "sha256": "29e09c89ba69f7f9051eea428739658d7bed11ad87c04a8337ae12661cef9a97",
+      "bytes": 5251
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/feature_extraction_vs_selection_v1.png",
+      "sha256": "43ae30c247c5b9ab62e4cd875e9cedea5d9c604c0e246a67cffacbb65e03f307",
+      "bytes": 61395
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/output_01_pca_lda_10_0_v1.png",
+      "sha256": "6392ffccd3c079af06ceb34382d1cd8deb68a19bb604ad9fb21946ee4cbb4aee",
+      "bytes": 56141
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/output_01_pca_lda_16_0_v1.png",
+      "sha256": "74982c26fecf0466cbae31de3c99e7128f6942ab5a69ffb6b387b34b8521b16c",
+      "bytes": 53960
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/output_01_pca_lda_20_1_v1.png",
+      "sha256": "bf10965c03a5e6d518fc981cf3c2e4fdc93673646ad2f123ee051ed1bba201c6",
+      "bytes": 62497
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/output_01_pca_lda_8_0_v1.png",
+      "sha256": "f950f5867b97429a98813e0b4789385eb3a24b0730aa6d60ca81c0f429b9cbdb",
+      "bytes": 58730
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/pca_lda_objectives_v1.png",
+      "sha256": "fbadf37819b7b66caa5966e9a7c7ef63200842941b47739f54ce6b0bd9e8829e",
+      "bytes": 160834
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/notion/notion_ml_model_dimensionality_reduction_01_v1.png",
+      "sha256": "15712db8d0c65a2460f8ab4cbf6e4a58a2ba408deceebacbe7da7662b00281ac",
+      "bytes": 56578
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/notion/notion_ml_model_dimensionality_reduction_02_v1.png",
+      "sha256": "c248c6b9416c22b334b579ed0262244d409e04418e57840af930f6a6a9f538c9",
+      "bytes": 54600
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/notion/notion_ml_model_dimensionality_reduction_03_v1.png",
+      "sha256": "9fa9314abd84034f555c9f9d08d726a2cda01294c864189322f6767c3b84083e",
+      "bytes": 103539
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/clustering_algorithm_comparison_v1.png",
+      "sha256": "f03719c4bebbaceb4c8583c0c60613ec295c947b3d0d72957675715ca786925f",
+      "bytes": 739817
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/kmeans_convergence_v1.gif",
+      "sha256": "3d2d8ad8526ff6f1a2d7ded66a7a7be7a01aed0336b0a1d47c56b163b28806ff",
+      "bytes": 511095
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_10_0_v1.png",
+      "sha256": "724ff277a76ab1657bd5babad8b097ee39113efc11b1b7d040597d9d1ef44111",
+      "bytes": 172736
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_12_1_v1.png",
+      "sha256": "abf483b6f92417c3135eaa1660a0f0285e7f8bc656b5fa8961134c5650afc7e5",
+      "bytes": 44091
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_15_0_v1.png",
+      "sha256": "466ddf9c3d64f69f8228c7c014e1e1b9c514fdc4f88cb7853a352d17d2486026",
+      "bytes": 92515
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_17_1_v1.png",
+      "sha256": "1b6a68f99c2931f5546a6ce9057719e37c31d6c93db4bec651e1ec50395621d3",
+      "bytes": 19538
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_19_1_v1.png",
+      "sha256": "32ac1ebf994cbcae434d1e886abd2aefc39db5a522aae8b6b1e3a0c7d3050209",
+      "bytes": 20104
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/01_kmeans/output_01_kmeans_22_1_v1.png",
+      "sha256": "e1e7d2ff67e5f4d0aab8ccaf06a5e3a11c9bbb1acfddc0618ed927ef7c6af5e4",
+      "bytes": 19259
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/dbscan_core_border_points_v1.png",
+      "sha256": "234bd8312e8d182f3c4f97076108624a8192b04799fa81b6acf463f114850154",
+      "bytes": 8998
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/dbscan_density_expansion_v1.gif",
+      "sha256": "41eb775af02c73b078a7c211aba0b08cc71338404f287f434cfd965a42f34db3",
+      "bytes": 10349836
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/dbscan_vs_kmeans_v1.jpeg",
+      "sha256": "8e27037be3c447101c4a239e25dea145f5301ca62c5e606f5082b48b2ede5048",
+      "bytes": 17155
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_11_0_v1.png",
+      "sha256": "a37e1c8f1c4267371f6c5ddb55b835fa1254104e39f642f9bd399efd1cdfc63c",
+      "bytes": 150358
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_13_0_v1.png",
+      "sha256": "d5388a6e7425b547289e0f6b0559b3b936b908ef4e05e8a12644852f67aeb4b0",
+      "bytes": 241652
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_19_0_v1.png",
+      "sha256": "0fe73e58dfdf62f980acb28b08657ec0d24710ed2f50cfed9f3161b10bb1fda2",
+      "bytes": 92331
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_4_0_v1.png",
+      "sha256": "273ab4666464634448ae5ae34c35b7336478199500ed174b460804b2dd1d34ea",
+      "bytes": 79434
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_6_4_v1.png",
+      "sha256": "4c3032a8f8820fa365a44c477ebd1f13149f69c7e78bd70444cbd8dd2a2c091d",
+      "bytes": 164243
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/02_dbscan/output_02_dbscan_7_1_v1.png",
+      "sha256": "6be440753d638529d690a84de38d6abc99eb07a43f3a992c64776f3b93a08a78",
+      "bytes": 75667
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_16_0_v1.png",
+      "sha256": "6031dee214c942337838dc6e32e7800ae7094563cbb731d49c5d0db90b09091e",
+      "bytes": 33687
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_16_1_v1.png",
+      "sha256": "2d0a47e5d0d4c7f395cbd6bb681a007aedb12865ffcfff3cf31f546fbfe27a2f",
+      "bytes": 33663
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_20_1_v1.png",
+      "sha256": "1c0a5601f39e9acf2e3f5c046bf817704d07de989d77b04cc73e7b21ec1eb120",
+      "bytes": 34089
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_24_1_v1.png",
+      "sha256": "49af5bd6e4f92467f2315d5617ed117c1cbd03abf7d21e8a7e1056f94a05f2ee",
+      "bytes": 35056
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/03_rfm_customer_segmentation/output_03_rfm_customer_segmentation_26_0_v1.png",
+      "sha256": "b7ace7da2084fb5ac2b3a59f9ec2e950571b8d794be0ba94db6dce9fb3620dc8",
+      "bytes": 182086
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/notion/notion_ml_model_unsupervised_learning_01_v1.png",
+      "sha256": "fe76fca7b79c06175e6f9301f530e0674ca9a200ff24f0348cb985386527406a",
+      "bytes": 45521
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/notion/notion_ml_model_unsupervised_learning_02_v1.png",
+      "sha256": "a2f2ac1b82f8cf6e66d510f39fcffb50d9cffa894d749f61c73c3b1e75cb9d24",
+      "bytes": 46696
+    },
+    {
+      "path": "05_machine_learning/07_unsupervised_learning/notion/notion_ml_model_unsupervised_learning_03_v1.png",
+      "sha256": "ffdbeb42e95b67e23024c1410033e189d92dbc87ce8666a9eecc5d7cc7b21a0c",
+      "bytes": 39238
+    },
+    {
+      "path": "05_machine_learning/08_model_performance/02_hyperparameter_tuning/output_02_hyperparameter_tuning_14_1_v1.png",
+      "sha256": "c45875f9fdfb777664a84b58ed8de5104abc1f2a8ea69e2137486e19a9fb1290",
+      "bytes": 29782
+    },
+    {
+      "path": "05_machine_learning/08_model_performance/notion/notion_model_validation_01_v1.png",
+      "sha256": "692fc58132e9a38a7ad444b357fac24f6bc66e3a7763fe0d40597bd77be62c94",
+      "bytes": 107659
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/01_classification_evaluation_metrics/output_01_classification_evaluation_metrics_22_0_v1.png",
+      "sha256": "1ebd4727fc4d3732221d4a9d03c1b2b2b37373ca0bf689b19e6ced5efc50762c",
+      "bytes": 26067
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/01_classification_evaluation_metrics/output_01_classification_evaluation_metrics_26_0_v1.png",
+      "sha256": "551439a2cdcb40cadd8de5790ab6b184a01228cb1cb648ef72afadb8b12f6b7b",
+      "bytes": 17925
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/02_regression_evaluation_metrics/output_02_regression_evaluation_metrics_18_0_v1.png",
+      "sha256": "729b0cf8b8a497a3bda6cfebcb7a9987de9c2cbccd90478b8f934c76888bc95f",
+      "bytes": 29938
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/02_regression_evaluation_metrics/output_02_regression_evaluation_metrics_20_2_v1.png",
+      "sha256": "cb7e2ec21b7c0051ef2df52e1b82e2524080a6a2ee0f6b634ce76d8993b2abb3",
+      "bytes": 24502
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/notion/notion_model_validation_02_v1.png",
+      "sha256": "5436db3e1fd3e2a3a530efa7abe3d74149c0c4fe99e2306c83c72477ad8a70c4",
+      "bytes": 32100
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/notion/notion_model_validation_03_v1.png",
+      "sha256": "11245f565a92d6681a441a5bdbdb411775007d2c8c0e982841d8b91eef5b7ae7",
+      "bytes": 78249
+    },
+    {
+      "path": "05_machine_learning/10_recommendation_system/01_regression_based_recommendation/output_01_regression_based_recommendation_26_1_v1.png",
+      "sha256": "1be42109452f561c45853561be5cfe5dcb8db0ee99d5e77391036eebc347266f",
+      "bytes": 27453
     }
   ]
 }
