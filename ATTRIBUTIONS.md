@@ -228,6 +228,7 @@
 | `practice_02_svc/output_02_svc_16_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4877줄에서 사용 |
 | `practice_02_svc/output_02_svc_18_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 4992줄에서 사용 |
 | `practice_03_svr/output_03_svr_12_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `04_decision_tree_svm` 교안 5406줄에서 사용 |
+| `03_svc/attachment_03_svc_a9965f28_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `a9965f28-31aa-4d19-9e04-3c9769dbd6a8.png`, 커밋 cd802d7부터 사용)을 바이트 그대로 올림, 원출처 미확인. `03_svc.ipynb` 칸 4에서 사용 |
 
 ## 05_machine_learning/05_ensemble
 
@@ -246,6 +247,8 @@
 | `practice_cumulative_review_05_used_car_model_selection_thinking/output_05_used_car_model_selection_thinking_8_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8355줄에서 사용 |
 | `practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_10_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8770줄에서 사용 |
 | `practice_cumulative_review_06_digits_image_classification_extra/output_06_digits_image_classification_extra_4_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `05_ensemble` 교안 8574줄에서 사용 |
+| `02_bagging_random_forest/attachment_02_bagging_random_forest_9618d395_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `9618d395-e6fe-4997-ad87-60c5b9359d0b.png`, 커밋 10aab31부터 사용)을 바이트 그대로 올림, 원출처 미확인. `02_bagging_random_forest.ipynb` 칸 11에서 사용 |
+| `02_bagging_random_forest/attachment_02_bagging_random_forest_aa14b395_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `aa14b395-ef2e-4348-be29-12eeb532def1.png`, 커밋 10aab31부터 사용)을 바이트 그대로 올림, 원출처 미확인. `02_bagging_random_forest.ipynb` 칸 13에서 사용 |
 
 ## 05_machine_learning/06_dimensionality_reduction
 
@@ -262,6 +265,9 @@
 | `notion/notion_ml_model_dimensionality_reduction_01_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 866줄에서 사용 |
 | `notion/notion_ml_model_dimensionality_reduction_02_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 88줄에서 사용 |
 | `notion/notion_ml_model_dimensionality_reduction_03_v1.png` | 기존 수업자료 그림 | Notion 「머신러닝 모델: 차원 축소」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `06_dimensionality_reduction` 교안 91줄에서 사용 |
+| `01_pca_lda/attachment_01_pca_lda_8df79055_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `8df79055-e4de-4b9f-955e-9ea70fe9a741.png`, 커밋 4465017부터 사용)을 바이트 그대로 올림, 원출처 미확인. `01_pca_lda.ipynb` 칸 13에서 사용 |
+| `01_pca_lda/attachment_01_pca_lda_a0e9d8dd_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `a0e9d8dd-6a83-409a-90b6-e507192b634e.png`, 커밋 4465017부터 사용)을 바이트 그대로 올림, 원출처 미확인. `01_pca_lda.ipynb` 칸 17에서 사용 |
+| `practice_01_pca_lda/attachment_01_pca_lda_fac5c5e2_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `fac5c5e2-5ceb-4bd3-8000-db711115a3c8.png`, 커밋 a554c94부터 사용)을 바이트 그대로 올림, 원출처 미확인. `01_pca_lda.ipynb` 칸 7에서 사용 |
 
 ## 05_machine_learning/07_unsupervised_learning
 
@@ -310,6 +316,7 @@
 | `02_regression_evaluation_metrics/output_02_regression_evaluation_metrics_20_2_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `09_evaluation_metrics` 교안 1871줄에서 사용 |
 | `notion/notion_model_validation_02_v1.png` | 기존 수업자료 그림 | Notion 「모델 검증」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `09_evaluation_metrics` 교안 682줄에서 사용 |
 | `notion/notion_model_validation_03_v1.png` | 기존 수업자료 그림 | Notion 「모델 검증」 페이지 그림을 교안용으로 저장한 파일, 원출처 미확인. `09_evaluation_metrics` 교안 75줄에서 사용 |
+| `01_classification_evaluation_metrics/attachment_01_classification_evaluation_metrics_de61ab58_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `de61ab58-15c0-4300-a1af-7fdf07370f19.png`, 커밋 575e396부터 사용)을 바이트 그대로 올림, 원출처 미확인. `01_classification_evaluation_metrics.ipynb` 칸 15에서 사용 |
 
 ## 05_machine_learning/10_recommendation_system
 

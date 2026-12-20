@@ -1176,6 +1176,41 @@
       "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/09_logistic_regression_v1.svg",
       "sha256": "6a441f35d89fbb695f6afc018650ca164b8270298ecdecd191c855dccd415d6d",
       "bytes": 4142
+    },
+    {
+      "path": "05_machine_learning/04_decision_tree_svm/03_svc/attachment_03_svc_a9965f28_v1.png",
+      "sha256": "227c86deafe8a636c7a1de9b1b9ef179921b0c6b76a2d002e96c3e06ae07b241",
+      "bytes": 305105
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/02_bagging_random_forest/attachment_02_bagging_random_forest_9618d395_v1.png",
+      "sha256": "931c2f0ce2150f99c5cbd3abc80f9fad6a9dcdf5724fc80cdb97776837be58ca",
+      "bytes": 1589165
+    },
+    {
+      "path": "05_machine_learning/05_ensemble/02_bagging_random_forest/attachment_02_bagging_random_forest_aa14b395_v1.png",
+      "sha256": "71a27fa776a4e1d4b87da5478d0eb19dac2d66279b79a913fbc1ef5ba9d0d762",
+      "bytes": 1581860
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/attachment_01_pca_lda_8df79055_v1.png",
+      "sha256": "f6caebcc71e22daaccd57e41bfb733f7870d175029a38d41a7e1e05da78a3175",
+      "bytes": 1575088
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/01_pca_lda/attachment_01_pca_lda_a0e9d8dd_v1.png",
+      "sha256": "62d706d96de3c7471877a3a2d615a74fcb40169f330bf920732f8dc5f28df6f5",
+      "bytes": 1689592
+    },
+    {
+      "path": "05_machine_learning/06_dimensionality_reduction/practice_01_pca_lda/attachment_01_pca_lda_fac5c5e2_v1.png",
+      "sha256": "8b3d48f095f5429664b00f9d4f5d5969cd1f54b19c91e1adfb1ec51aa1dde44d",
+      "bytes": 76465
+    },
+    {
+      "path": "05_machine_learning/09_evaluation_metrics/01_classification_evaluation_metrics/attachment_01_classification_evaluation_metrics_de61ab58_v1.png",
+      "sha256": "e644e1868be5b59849efe1808c57f29f21752e5e6dd2add7644bc4cb635b5c3d",
+      "bytes": 39721
     }
   ]
 }
