@@ -338,6 +338,11 @@
       "bytes": 26706
     },
     {
+      "path": "05_machine_learning/01_ml_overview/02_classification_overview_knn/supervised_learning_concept.png",
+      "sha256": "4fe47334dbfd6a4846b1e6c52fff7d8120673842a4ce163402f7dd5c73653c2a",
+      "bytes": 188308
+    },
+    {
       "path": "05_machine_learning/01_ml_overview/notion/notion_ai_overview_01_v1.png",
       "sha256": "7654fae9c95e45bb7eb5ffdd1f33b5e9c7b5a888dbb4ad9ff98bfc2f6959b997",
       "bytes": 62134
@@ -1216,6 +1221,16 @@
       "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/02_decision_tree_classifier_v2.svg",
       "sha256": "0ac5eb7d0c76a90b48940e9acd14e886c959b42cbd806c55f860994a03443ee3",
       "bytes": 2667
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/machine_learning_concept.png",
+      "sha256": "3b7318ae6c9d1904dd28ec2514a3ef21e4bf42c93515ee7a7920545906ce11eb",
+      "bytes": 189896
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/unsupervised_learning_concept.png",
+      "sha256": "6e0f3421d007f8bd8a7783039a1c4e36c6581465af0c0cf6ccdeb03d08298fe1",
+      "bytes": 178802
     },
     {
       "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/fit_train_only_v1.png",
