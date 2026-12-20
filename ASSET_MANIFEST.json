@@ -1136,6 +1136,46 @@
       "path": "05_machine_learning/10_recommendation_system/01_regression_based_recommendation/output_01_regression_based_recommendation_26_1_v1.png",
       "sha256": "1be42109452f561c45853561be5cfe5dcb8db0ee99d5e77391036eebc347266f",
       "bytes": 27453
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/01_knn_classifier_v1.svg",
+      "sha256": "8ac88730825c8149017a23dc9cbba6e4005ac49e99b4feca4c2ef05ece5b0166",
+      "bytes": 3619
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/03_random_forest_v1.svg",
+      "sha256": "b644f10970cd33ee3d701b21b4bc739ea2995e069cef0feb8c6a3c754518d19f",
+      "bytes": 5296
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/04_gradient_boosting_v1.svg",
+      "sha256": "88c377fb37d19949eebb8fe81a9b4bd0ac6e1bc6f0a51ccf774d19b7d507581f",
+      "bytes": 5830
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/05_gaussian_nb_v1.svg",
+      "sha256": "bd363022d231fa5b9ca1afd20153837226faaabc89c13cd6284312d396af53cc",
+      "bytes": 6846
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/06_svc_v1.svg",
+      "sha256": "5000a608bb98d6d906e418a26e70c8e192daf43661e96c3fee062cfc3af90f7d",
+      "bytes": 3325
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/07_linear_regression_v1.svg",
+      "sha256": "ca871b30c1c4863c430352f15a38fc42d6fbd9f32677ebf1b5444ee921296744",
+      "bytes": 3170
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/08_ridge_lasso_v1.svg",
+      "sha256": "5bb64a8ee38bb1fd97de0b54e615b795d4d3291afbffb667b4bfdd465645b21b",
+      "bytes": 2973
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/09_logistic_regression_v1.svg",
+      "sha256": "6a441f35d89fbb695f6afc018650ca164b8270298ecdecd191c855dccd415d6d",
+      "bytes": 4142
     }
   ]
 }

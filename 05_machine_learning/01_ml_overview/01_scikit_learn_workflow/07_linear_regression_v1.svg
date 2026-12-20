@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">LinearRegression</title>
+  <desc id="desc">길이로 무게를 예측합니다. 각 점에서 직선까지 세로 차이를 제곱해 더한 값이 가장 작은 직선입니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">LinearRegression</text>
+  <path d="M44 82 V251 H450" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <text x="44" y="64" text-anchor="middle" font-size="18" font-weight="650" fill="#445F76">무게</text>
+  <text x="432" y="279" text-anchor="middle" font-size="18" font-weight="650" fill="#445F76">길이</text>
+  <path d="M68 215.07 L68 225.07" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M100 235.75 L100 212.75" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M132 170.43 L132 200.43" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M164 197.11 L164 188.11" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M196 191.79 L196 175.79" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M228 155.47 L228 163.47" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M260 143.15 L260 151.15" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M292 154.83 L292 138.83" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M324 135.51 L324 126.51" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M356 84.19 L356 114.19" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M388 124.87 L388 101.87" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M420 79.55 L420 89.55" stroke="#99ADBE" stroke-width="2.3" fill="none"/>
+  <path d="M53 230.85 L446 79.54" stroke="#1F61CC" stroke-width="4.3" fill="none"/>
+  <circle cx="68" cy="215.07" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="100" cy="235.75" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="132" cy="170.43" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="164" cy="197.11" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="196" cy="191.79" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="228" cy="155.47" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="260" cy="143.15" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="292" cy="154.83" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="324" cy="135.51" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="356" cy="84.19" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="388" cy="124.87" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  <circle cx="420" cy="79.55" r="7" fill="#162F49" stroke="#FFFFFF" stroke-width="1.6" />
+  </g>
+</svg>

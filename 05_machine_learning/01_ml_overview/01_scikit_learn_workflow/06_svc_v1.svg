@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">SVC</title>
+  <desc id="desc">직선으로 나눌 수 있는 예입니다. 두 종류에서 경계선에 가장 가까운 점을 동그라미로 표시했습니다. 두 점선 사이의 폭이 최대가 되도록 가운데 선을 정합니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">SVC</text>
+  <g transform="translate(240 150) rotate(18)">
+  <rect x="-40" y="-89" width="80" height="178" rx="0" fill="#DAF5ED" stroke="none" stroke-width="2"/>
+  <path d="M-40 -89 L-40 89" stroke="#007F72" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+  <path d="M40 -89 L40 89" stroke="#007F72" stroke-width="2.5" fill="none" stroke-dasharray="6 6"/>
+  <path d="M0 -96 L0 96" stroke="#162F49" stroke-width="4" fill="none"/>
+  <circle cx="-161" cy="-8" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-115" cy="6" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-123" cy="-58" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-94" cy="46" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-84" cy="-16" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-40" cy="-53" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-40" cy="47" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-74" cy="78" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="-167" cy="41" r="8.8" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <path d="M40 -26.75 L49.6 -8.32 30.4 -8.32Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M72 -73.75 L81.6 -55.32 62.4 -55.32Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M92 2.25 L101.6 20.68 82.4 20.68Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M94 51.25 L103.6 69.68 84.4 69.68Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M129 -38.75 L138.6 -20.32 119.4 -20.32Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M147 18.25 L156.6 36.68 137.4 36.68Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M120 -88.75 L129.6 -70.32 110.4 -70.32Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M161 -57.75 L170.6 -39.32 151.4 -39.32Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <circle cx="-40" cy="-53" r="14" fill="none" stroke="#162F49" stroke-width="2.3" />
+  <circle cx="-40" cy="47" r="14" fill="none" stroke="#162F49" stroke-width="2.3" />
+  <circle cx="40" cy="-16" r="14" fill="none" stroke="#162F49" stroke-width="2.3" />
+  <path d="M-39 16 L39 16" stroke="#007F72" stroke-width="3" fill="none"/><path d="M30 10.87 L39 16 30 21.13" stroke="#007F72" stroke-width="3" fill="none"/><path d="M-30 21.13 L-39 16 -30 10.87" stroke="#007F72" stroke-width="3" fill="none"/>
+  </g>
+  <text x="240" y="278" text-anchor="middle" font-size="20" font-weight="700" fill="#007F72">가장 넓은 간격</text>
+  </g>
+</svg>

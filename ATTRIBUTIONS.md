@@ -91,6 +91,14 @@
 | 파일 | 구분 | 출처 또는 제작 기준 |
 |---|---|---|
 | `01_scikit_learn_workflow/sklearn_algorithm_cheat_sheet_v1.png` | 외부 공식 문서 그림 | scikit-learn 1.3 문서 `https://scikit-learn.org/1.3/_static/ml_map.png`를 바이트 그대로 올림. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/01_knn_classifier_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. KNeighborsClassifier: 가까운 이웃 3개의 다수결. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/03_random_forest_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. RandomForest: 세 트리 예측의 평균(분류 확률, 회귀 값). `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/04_gradient_boosting_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. GradientBoosting: 앞 트리가 남긴 차이를 다음 트리가 줄이는 회귀 예. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/05_gaussian_nb_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. GaussianNB: 두 종류의 수가 같을 때 길이 분포 곡선 비교. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/06_svc_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. SVC: 가장 넓은 간격의 경계선과 가장 가까운 점. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/07_linear_regression_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. LinearRegression: 길이로 무게를 예측하는 직선. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/08_ridge_lasso_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. LinearRegression·Ridge·Lasso: 특성마다 곱하는 값의 크기 비교. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
+| `01_scikit_learn_workflow/09_logistic_regression_v1.svg` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. LogisticRegression: 도미일 확률의 S자 곡선과 0.5 기준. `01_scikit_learn_workflow.ipynb` 칸 3에서 사용 |
 | `02_classification_overview_knn/fish_5z0jBB_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/5z0jBB+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
 | `02_classification_overview_knn/fish_C8jz9h_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/C8jz9h+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |
 | `02_classification_overview_knn/fish_CcYfbX_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/CcYfbX+`의 그림과 바이트가 같음, 원출처 미확인. `02_classification_overview_knn.ipynb` 칸 54에서 사용 |

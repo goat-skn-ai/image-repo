@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">LogisticRegression</title>
+  <desc id="desc">길이로 도미일 확률을 예측하는 두 종류 분류 예입니다. 확률 0.5를 기준으로 낮은 쪽은 빙어, 높은 쪽은 도미로 구분합니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">LogisticRegression</text>
+  <text x="60" y="60" text-anchor="start" font-size="18" font-weight="650" fill="#445F76">도미일 확률</text>
+  <path d="M60 73 V237 H449" stroke="#99ADBE" stroke-width="2.2" fill="none"/>
+  <text x="43" y="78" text-anchor="end" font-size="18" font-weight="650" fill="#445F76">1</text>
+  <text x="43" y="160" text-anchor="end" font-size="18" font-weight="650" fill="#162F49">0.5</text>
+  <text x="43" y="242" text-anchor="end" font-size="18" font-weight="650" fill="#445F76">0</text>
+  <path d="M60 154 L450 154" stroke="#445F76" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+  <path d="M252 154 L252 237" stroke="#445F76" stroke-width="2" fill="none" stroke-dasharray="6 6"/>
+  <path d="M64 235.45 L66 235.42 L68 235.38 L70 235.34 L72 235.3 L74 235.26 L76 235.21 L78 235.16 L80 235.11 L82 235.06 L84 235 L86 234.93 L88 234.87 L90 234.8 L92 234.72 L94 234.65 L96 234.56 L98 234.47 L100 234.38 L102 234.28 L104 234.17 L106 234.06 L108 233.94 L110 233.81 L112 233.68 L114 233.53 L116 233.38 L118 233.22 L120 233.05 L122 232.87 L124 232.68 L126 232.47 L128 232.26 L130 232.03 L132 231.79 L134 231.53 L136 231.26 L138 230.98 L140 230.67 L142 230.35 L144 230.01 L146 229.65 L148 229.27 L150 228.87 L152 228.44 L154 227.99 L156 227.52 L158 227.02 L160 226.49 L162 225.93 L164 225.35 L166 224.73 L168 224.07 L170 223.38 L172 222.66 L174 221.9 L176 221.1 L178 220.26 L180 219.37 L182 218.44 L184 217.47 L186 216.45 L188 215.38 L190 214.27 L192 213.1 L194 211.88 L196 210.6 L198 209.27 L200 207.89 L202 206.45 L204 204.95 L206 203.4 L208 201.79 L210 200.12 L212 198.39 L214 196.61 L216 194.76 L218 192.86 L220 190.91 L222 188.9 L224 186.84 L226 184.73 L228 182.57 L230 180.36 L232 178.11 L234 175.83 L236 173.5 L238 171.14 L240 168.75 L242 166.33 L244 163.89 L246 161.43 L248 158.96 L250 156.48 L252 154" stroke="#D54C1D" stroke-width="4.5" fill="none"/>
+  <path d="M252 154 L254 151.52 L256 149.04 L258 146.57 L260 144.11 L262 141.67 L264 139.25 L266 136.86 L268 134.5 L270 132.17 L272 129.89 L274 127.64 L276 125.43 L278 123.27 L280 121.16 L282 119.1 L284 117.09 L286 115.14 L288 113.24 L290 111.39 L292 109.61 L294 107.88 L296 106.21 L298 104.6 L300 103.05 L302 101.55 L304 100.11 L306 98.73 L308 97.4 L310 96.12 L312 94.9 L314 93.73 L316 92.62 L318 91.55 L320 90.53 L322 89.56 L324 88.63 L326 87.74 L328 86.9 L330 86.1 L332 85.34 L334 84.62 L336 83.93 L338 83.27 L340 82.65 L342 82.07 L344 81.51 L346 80.98 L348 80.48 L350 80.01 L352 79.56 L354 79.13 L356 78.73 L358 78.35 L360 77.99 L362 77.65 L364 77.33 L366 77.02 L368 76.74 L370 76.47 L372 76.21 L374 75.97 L376 75.74 L378 75.53 L380 75.32 L382 75.13 L384 74.95 L386 74.78 L388 74.62 L390 74.47 L392 74.32 L394 74.19 L396 74.06 L398 73.94 L400 73.83 L402 73.72 L404 73.62 L406 73.53 L408 73.44 L410 73.35 L412 73.28 L414 73.2 L416 73.13 L418 73.07 L420 73 L422 72.94 L424 72.89 L426 72.84 L428 72.79 L430 72.74 L432 72.7 L434 72.66 L436 72.62 L438 72.58 L440 72.55 L442 72.52 L444 72.49 L446 72.46 L448 72.43" stroke="#1F61CC" stroke-width="4.5" fill="none"/>
+  <circle cx="252" cy="154" r="6.8" fill="#162F49" stroke="#FFFFFF" stroke-width="2" />
+  <text x="138" y="201" text-anchor="middle" font-size="21" font-weight="700" fill="#D54C1D">빙어</text>
+  <text x="370" y="117" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">도미</text>
+  <text x="429" y="271" text-anchor="middle" font-size="18" font-weight="650" fill="#445F76">길이</text>
+  </g>
+</svg>

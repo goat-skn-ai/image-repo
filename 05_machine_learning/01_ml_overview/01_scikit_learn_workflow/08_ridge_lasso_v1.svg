@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">특성마다 곱하는 값</title>
+  <desc id="desc">같은 자료에서 길이, 높이, 너비 순으로 구한 계수입니다. 선형 회귀는 6, 3, 1이고 Ridge는 4, 2, 3분의 2입니다. Lasso는 4.5, 1.5, 0이 되어 이 예의 너비 계수만 0입니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">특성마다 곱하는 값</text>
+  <rect x="106" y="54" width="15" height="15" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/>
+  <text x="131" y="69" text-anchor="start" font-size="18" font-weight="600" fill="#162F49">길이</text>
+  <rect x="205" y="54" width="15" height="15" rx="3" fill="#007F72" stroke="none" stroke-width="2"/>
+  <text x="230" y="69" text-anchor="start" font-size="18" font-weight="600" fill="#162F49">높이</text>
+  <rect x="304" y="54" width="15" height="15" rx="3" fill="#D54C1D" stroke="none" stroke-width="2"/>
+  <text x="329" y="69" text-anchor="start" font-size="18" font-weight="600" fill="#162F49">너비</text>
+  <path d="M28 233 L148 233" stroke="#99ADBE" stroke-width="2" fill="none"/>
+  <rect x="44" y="101" width="24" height="132" rx="2.5" fill="#1F61CC" stroke="none" stroke-width="2"/>
+  <rect x="76" y="167" width="24" height="66" rx="2.5" fill="#007F72" stroke="none" stroke-width="2"/>
+  <rect x="108" y="211" width="24" height="22" rx="2.5" fill="#D54C1D" stroke="none" stroke-width="2"/>
+  <text x="88" y="266" text-anchor="middle" font-size="16" font-weight="700" fill="#162F49">LinearRegression</text>
+  <path d="M180 233 L300 233" stroke="#99ADBE" stroke-width="2" fill="none"/>
+  <rect x="196" y="145" width="24" height="88" rx="2.5" fill="#1F61CC" stroke="none" stroke-width="2"/>
+  <rect x="228" y="189" width="24" height="44" rx="2.5" fill="#007F72" stroke="none" stroke-width="2"/>
+  <rect x="260" y="218.33" width="24" height="14.67" rx="2.5" fill="#D54C1D" stroke="none" stroke-width="2"/>
+  <text x="240" y="266" text-anchor="middle" font-size="19" font-weight="700" fill="#162F49">Ridge</text>
+  <path d="M332 233 L452 233" stroke="#99ADBE" stroke-width="2" fill="none"/>
+  <rect x="348" y="134" width="24" height="99" rx="2.5" fill="#1F61CC" stroke="none" stroke-width="2"/>
+  <rect x="380" y="200" width="24" height="33" rx="2.5" fill="#007F72" stroke="none" stroke-width="2"/>
+  <text x="424" y="221" text-anchor="middle" font-size="22" font-weight="700" fill="#D54C1D">0</text>
+  <path d="M412 232 L436 232" stroke="#D54C1D" stroke-width="3" fill="none"/>
+  <text x="392" y="266" text-anchor="middle" font-size="19" font-weight="700" fill="#162F49">Lasso</text>
+  </g>
+</svg>

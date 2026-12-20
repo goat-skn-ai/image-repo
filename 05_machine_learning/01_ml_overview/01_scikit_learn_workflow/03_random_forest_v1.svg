@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">RandomForest</title>
+  <desc id="desc">세 트리의 예측을 모읍니다. 분류 예에서 도미 확률 90%, 70%, 20%의 평균은 60%입니다. 회귀 예에서 12, 18, 15의 평균은 15입니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">RandomForest</text>
+  <g transform="translate(81 64) scale(1.06)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="-26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="19.5" y="16.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="-46.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="-18.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/></g>
+  <g transform="translate(240 64) scale(1.06)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="-26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="-46.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="-18.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="5.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="33.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/></g>
+  <g transform="translate(399 64) scale(1.06)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="-32.5" y="16.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><circle cx="26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="5.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/><rect x="33.5" y="39.5" width="13" height="13" rx="3" fill="#1F61CC" stroke="none" stroke-width="2"/></g>
+  <path d="M81 134 V143 Q81 149 87 149 H393 Q399 149 399 143 V134 M240 134 V149" stroke="#445F76" stroke-width="2.7" fill="none"/>
+  <path d="M240 149 L240 171" stroke="#445F76" stroke-width="2.7" fill="none"/><path d="M244.56 163 L240 171 235.44 163" stroke="#445F76" stroke-width="2.7" fill="none"/>
+  <text x="240" y="199" text-anchor="middle" font-size="20" font-weight="650" fill="#162F49">세 예측의 평균</text>
+  <text x="40" y="235" text-anchor="start" font-size="18" font-weight="700" fill="#1F61CC">도미 확률</text>
+  <text x="40" y="273" text-anchor="start" font-size="18" font-weight="700" fill="#007F72">예측 무게</text>
+  <text x="162" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#1F61CC">90%</text>
+  <text x="226" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#1F61CC">70%</text>
+  <text x="290" y="235" text-anchor="middle" font-size="19" font-weight="600" fill="#1F61CC">20%</text>
+  <text x="162" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#007F72">12</text>
+  <text x="226" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#007F72">18</text>
+  <text x="290" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#007F72">15</text>
+  <path d="M326 228 L357 228" stroke="#1F61CC" stroke-width="2.6" fill="none"/><path d="M349 223.44 L357 228 349 232.56" stroke="#1F61CC" stroke-width="2.6" fill="none"/>
+  <path d="M326 266 L357 266" stroke="#007F72" stroke-width="2.6" fill="none"/><path d="M349 261.44 L357 266 349 270.56" stroke="#007F72" stroke-width="2.6" fill="none"/>
+  <text x="403" y="236" text-anchor="middle" font-size="22" font-weight="700" fill="#1F61CC">60%</text>
+  <text x="403" y="274" text-anchor="middle" font-size="22" font-weight="700" fill="#007F72">15</text>
+  </g>
+</svg>

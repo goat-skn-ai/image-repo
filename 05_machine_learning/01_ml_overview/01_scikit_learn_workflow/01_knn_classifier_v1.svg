@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">KNeighborsClassifier</title>
+  <desc id="desc">물음표가 새 점입니다. 가까운 세 이웃 중 파란 원이 두 개, 주황 삼각형이 한 개이므로 새 점은 파란 원으로 분류됩니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">KNeighborsClassifier</text>
+  <text x="236" y="68" text-anchor="middle" font-size="17" font-weight="650" fill="#445F76">새 점</text>
+  <circle cx="236" cy="148" r="69" fill="#F2F7FB" stroke="#445F76" stroke-width="2.5" stroke-dasharray="6 6"/>
+  <path d="M236 76 L236 129" stroke="#99ADBE" stroke-width="1.8" fill="none" stroke-dasharray="3 5"/>
+  <path d="M236 148 L207 118" stroke="#99ADBE" stroke-width="2.5" fill="none"/>
+  <path d="M236 148 L215 184" stroke="#99ADBE" stroke-width="2.5" fill="none"/>
+  <path d="M236 148 L274 147" stroke="#99ADBE" stroke-width="2.5" fill="none"/>
+  <circle cx="56" cy="145" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="88" cy="89" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="122" cy="124" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="106" cy="195" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="146" cy="163" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="161" cy="72" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="207" cy="118" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="215" cy="184" r="9.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <path d="M274 135.24 L284.5 155.4 263.5 155.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M316 71.24 L326.5 91.4 305.5 91.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M334 175.24 L344.5 195.4 323.5 195.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M359 113.24 L369.5 133.4 348.5 133.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M409 65.24 L419.5 85.4 398.5 85.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M420 153.24 L430.5 173.4 409.5 173.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M388 201.24 L398.5 221.4 377.5 221.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M355 57.24 L365.5 77.4 344.5 77.4Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <circle cx="236" cy="148" r="15" fill="#162F49" stroke="none" stroke-width="2" />
+  <text x="236" y="155" text-anchor="middle" font-size="21" font-weight="700" fill="#FFFFFF">?</text>
+  <text x="59" y="268" text-anchor="start" font-size="19" font-weight="700" fill="#162F49">가까운 이웃 3개</text>
+  <circle cx="220" cy="261" r="9" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="245" cy="261" r="9" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <path d="M271 249.8 L281 269 261 269Z" stroke="none" stroke-width="1" fill="#D54C1D"/>
+  <path d="M300 261 L342 261" stroke="#445F76" stroke-width="3" fill="none"/><path d="M332 255.3 L342 261 332 266.7" stroke="#445F76" stroke-width="3" fill="none"/>
+  <circle cx="378" cy="261" r="17" fill="#E5F0FF" stroke="none" stroke-width="2" />
+  <circle cx="378" cy="261" r="11.5" fill="#1F61CC" stroke="none" stroke-width="2" />
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">GradientBoosting</title>
+  <desc id="desc">오차를 줄이도록 트리를 차례로 더합니다. 실제값 100인 회귀 예시에서 처음 예측 60에 차례로 20, 10, 5를 더하면 80, 90, 95가 됩니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">GradientBoosting</text>
+  <path d="M32 86 L452 86" stroke="#007F72" stroke-width="2.3" fill="none" stroke-dasharray="6 6"/>
+  <text x="33" y="72" text-anchor="start" font-size="18" font-weight="700" fill="#007F72">실제값 100</text>
+  <text x="449" y="72" text-anchor="end" font-size="17" font-weight="600" fill="#445F76">회귀 예시</text>
+  <path d="M50 86 L50 230" stroke="#99ADBE" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M177 86 L177 158" stroke="#99ADBE" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M304 86 L304 122" stroke="#99ADBE" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M431 86 L431 104" stroke="#99ADBE" stroke-width="2.3" fill="none" stroke-dasharray="4 5"/>
+  <path d="M60 224.33 L166 164.24" stroke="#1F61CC" stroke-width="3" fill="none"/><path d="M155.64 164.21 L166 164.24 160.7 173.14" stroke="#1F61CC" stroke-width="3" fill="none"/>
+  <path d="M187 155.17 L293 125.12" stroke="#1F61CC" stroke-width="3" fill="none"/><path d="M282.94 122.64 L293 125.12 285.74 132.51" stroke="#1F61CC" stroke-width="3" fill="none"/>
+  <path d="M314 120.58 L420 105.56" stroke="#1F61CC" stroke-width="3" fill="none"/><path d="M410.37 101.74 L420 105.56 411.81 111.9" stroke="#1F61CC" stroke-width="3" fill="none"/>
+  <circle cx="50" cy="230" r="6.7" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="177" cy="158" r="6.7" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="304" cy="122" r="6.7" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <circle cx="431" cy="104" r="6.7" fill="#1F61CC" stroke="none" stroke-width="2" />
+  <text x="50" y="259" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">60</text>
+  <text x="177" y="187" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">80</text>
+  <text x="304" y="151" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">90</text>
+  <text x="431" y="133" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">95</text>
+  <g transform="translate(113 218) scale(0.65)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="-26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="19.5" y="16.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="-46.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="-18.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/></g>
+  <g transform="translate(240 172) scale(0.65)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M-26 23 L-12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="-26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><circle cx="26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="-46.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="-18.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="5.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="33.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/></g>
+  <g transform="translate(367 146) scale(0.65)"><path d="M0 0 L-26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M0 0 L26 23" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L12 46" stroke="#445F76" stroke-width="3.5" fill="none"/><path d="M26 23 L40 46" stroke="#445F76" stroke-width="3.5" fill="none"/><circle cx="0" cy="0" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="-32.5" y="16.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><circle cx="26" cy="23" r="6.5" fill="#FFFFFF" stroke="#162F49" stroke-width="3.5" /><rect x="5.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/><rect x="33.5" y="39.5" width="13" height="13" rx="3" fill="#007F72" stroke="none" stroke-width="2"/></g>
+  <text x="113" y="278" text-anchor="middle" font-size="19" font-weight="700" fill="#007F72">+20</text>
+  <text x="240" y="232" text-anchor="middle" font-size="19" font-weight="700" fill="#007F72">+10</text>
+  <text x="367" y="206" text-anchor="middle" font-size="19" font-weight="700" fill="#007F72">+5</text>
+  </g>
+</svg>
