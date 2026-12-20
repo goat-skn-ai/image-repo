@@ -1211,6 +1211,11 @@
       "path": "05_machine_learning/09_evaluation_metrics/01_classification_evaluation_metrics/attachment_01_classification_evaluation_metrics_de61ab58_v1.png",
       "sha256": "e644e1868be5b59849efe1808c57f29f21752e5e6dd2add7644bc4cb635b5c3d",
       "bytes": 39721
+    },
+    {
+      "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/02_decision_tree_classifier_v2.svg",
+      "sha256": "0ac5eb7d0c76a90b48940e9acd14e886c959b42cbd806c55f860994a03443ee3",
+      "bytes": 2667
     }
   ]
 }

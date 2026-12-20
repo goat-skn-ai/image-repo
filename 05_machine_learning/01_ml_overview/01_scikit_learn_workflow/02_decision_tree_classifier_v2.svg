@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-labelledby="title desc" xml:lang="ko">
+  <title id="title">DecisionTreeClassifier</title>
+  <desc id="desc">길이가 20.2 cm를 넘으면 도미, 20.2 cm 이하면 빙어로 예측하는 예시입니다.</desc>
+  <rect width="480" height="300" fill="white"/>
+  <g font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, Noto Sans CJK KR, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+  <text x="240" y="34" text-anchor="middle" font-size="23" font-weight="700" fill="#162F49">DecisionTreeClassifier</text>
+  <rect x="133" y="56" width="214" height="47" rx="23.5" fill="#F2F7FB" stroke="#162F49" stroke-width="2.5"/>
+  <text x="240" y="87" text-anchor="middle" font-size="21" font-weight="650" fill="#162F49">길이 &gt; 20.2 cm?</text>
+  <path d="M240 104 V122 H119 V159" stroke="#1F61CC" stroke-width="3" fill="none"/>
+  <path d="M240 122 H361 V159" stroke="#D54C1D" stroke-width="3" fill="none"/>
+  <path d="M111 150 L119 159 L127 150" stroke="#1F61CC" stroke-width="3" fill="none"/>
+  <path d="M353 150 L361 159 L369 150" stroke="#D54C1D" stroke-width="3" fill="none"/>
+  <text x="152" y="149" text-anchor="middle" font-size="18" font-weight="650" fill="#1F61CC">예</text>
+  <text x="308" y="149" text-anchor="middle" font-size="18" font-weight="650" fill="#D54C1D">아니요</text>
+  <g transform="translate(119 206)"><path d="M-63 0 Q-28 -46 21 -23 L43 -7 L69 -23 L65 0 L69 23 L43 7 Q-12 51 -63 0Z" stroke="none" stroke-width="0" fill="#1F61CC"/><path d="M-28 -21 Q-6 -45 23 -22 M-19 19 L-1 36 L16 19" stroke="none" stroke-width="0" fill="#1F61CC"/><path d="M-26 -16 Q-13 0 -26 15 M-9 -2 Q4 -6 15 4 L0 9Z" stroke="#FFFFFF" stroke-width="2.6" fill="none"/><circle cx="-42" cy="-5" r="5" fill="#FFFFFF" stroke="none" stroke-width="2" /><circle cx="-43" cy="-5" r="2.5" fill="#162F49" stroke="none" stroke-width="2" /></g>
+  <g transform="translate(361 206)"><path d="M-54 0 Q-32 -19 30 -4 L50 -15 L46 0 L50 15 L30 4 Q-29 20 -54 0Z" stroke="none" stroke-width="0" fill="#D54C1D"/><path d="M-15 -6 L2 -18 L10 -4" stroke="none" stroke-width="0" fill="#D54C1D"/><path d="M-19 2 Q-12 5 28 0" stroke="#FFFFFF" stroke-width="2.2" fill="none"/><circle cx="-38" cy="-2" r="3.7" fill="#FFFFFF" stroke="none" stroke-width="2" /><circle cx="-39" cy="-2" r="1.8" fill="#162F49" stroke="none" stroke-width="2" /></g>
+  <text x="119" y="275" text-anchor="middle" font-size="21" font-weight="700" fill="#1F61CC">도미</text>
+  <text x="361" y="275" text-anchor="middle" font-size="21" font-weight="700" fill="#D54C1D">빙어</text>
+  </g>
+</svg>
