@@ -1216,6 +1216,26 @@
       "path": "05_machine_learning/01_ml_overview/01_scikit_learn_workflow/02_decision_tree_classifier_v2.svg",
       "sha256": "0ac5eb7d0c76a90b48940e9acd14e886c959b42cbd806c55f860994a03443ee3",
       "bytes": 2667
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/fit_train_only_v1.png",
+      "sha256": "409ae9276cabf769cb901fc91ac31528f4793f9490c80bc2df0ce03887478056",
+      "bytes": 98295
+    },
+    {
+      "path": "05_machine_learning/02_regression/02_regression_overview_knn/r_squared_sse_sst_v1.png",
+      "sha256": "5e906ddbeea21397d8fb2380d54c09b9feab934a69bfddda667392a1699f771c",
+      "bytes": 130316
+    },
+    {
+      "path": "05_machine_learning/02_regression/04_regularized_linear_model/ridge_lasso_shape_v1.png",
+      "sha256": "097f10ac0a0bb8baff5d15e2baa60b646ea31833ad0d0f976942fc69bd5705f4",
+      "bytes": 217940
+    },
+    {
+      "path": "05_machine_learning/02_regression/05_gradient_descent/learning_rate_size_v1.png",
+      "sha256": "72615436b8baec88fa06031f145fa3cecbfbb23a93d07a1b9565b4432a0126a5",
+      "bytes": 113196
     }
   ]
 }

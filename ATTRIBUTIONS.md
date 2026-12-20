@@ -122,6 +122,7 @@
 
 | 파일 | 구분 | 출처 또는 제작 기준 |
 |---|---|---|
+| `01_preprocessing_feature_engineering/fit_train_only_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. fit은 train 데이터에만, transform은 train과 test에 적용하는 흐름과 전체 데이터로 fit하면 평균이 12에서 34로 바뀌는 예. `01_preprocessing_feature_engineering.ipynb` 칸 26에서 사용 |
 | `01_preprocessing_feature_engineering/output_01_preprocessing_feature_engineering_25_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1160줄에서 사용 |
 | `02_regression_overview_knn/output_02_regression_overview_knn_21_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1849줄에서 사용 |
 | `02_regression_overview_knn/output_02_regression_overview_knn_25_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1948줄에서 사용 |
@@ -130,11 +131,14 @@
 | `02_regression_overview_knn/output_02_regression_overview_knn_60_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3099줄에서 사용 |
 | `02_regression_overview_knn/output_02_regression_overview_knn_8_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1468줄에서 사용 |
 | `02_regression_overview_knn/polynomial_degree_fit_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/4j93wE+`의 그림과 바이트가 같음, 원출처 미확인. `02_regression_overview_knn.ipynb` 칸 56에서 사용 |
+| `02_regression_overview_knn/r_squared_sse_sst_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. R² = 1 − SSE/SST. SST는 평균선까지의 차이, SSE는 예측선까지의 차이. `02_regression_overview_knn.ipynb` 칸 13에서 사용 |
 | `03_linear_regression/output_03_linear_regression_14_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3439줄에서 사용 |
 | `03_linear_regression/output_03_linear_regression_28_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3810줄에서 사용 |
 | `03_linear_regression/output_03_linear_regression_31_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 3869줄에서 사용 |
 | `04_regularized_linear_model/output_04_regularized_linear_model_30_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5234줄에서 사용 |
+| `04_regularized_linear_model/ridge_lasso_shape_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. Ridge의 원 모양 범위와 Lasso의 마름모 범위에서 손실 등고선이 만나는 위치. `04_regularized_linear_model.ipynb` 칸 2에서 사용 |
 | `05_gradient_descent/gradient_descent_loss_curve_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/0vERpX+`의 그림과 바이트가 같음, 원출처 미확인. `02_regression` 교안 5269줄에서 사용 |
+| `05_gradient_descent/learning_rate_size_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. 학습률이 너무 작을 때, 적당할 때, 너무 클 때의 손실 이동. `05_gradient_descent.ipynb` 칸 10에서 사용 |
 | `05_gradient_descent/output_05_gradient_descent_11_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5773줄에서 사용 |
 | `05_gradient_descent/output_05_gradient_descent_11_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5775줄에서 사용 |
 | `05_gradient_descent/output_05_gradient_descent_11_3_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 5784줄에서 사용 |
