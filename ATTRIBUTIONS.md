@@ -123,6 +123,13 @@
 | 파일 | 구분 | 출처 또는 제작 기준 |
 |---|---|---|
 | `01_preprocessing_feature_engineering/fit_train_only_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. fit은 train 데이터에만, transform은 train과 test에 적용하는 흐름과 전체 데이터로 fit하면 평균이 12에서 34로 바뀌는 예. `01_preprocessing_feature_engineering.ipynb` 칸 26에서 사용 |
+| `01_preprocessing_feature_engineering/simple_imputer_mean_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. SimpleImputer가 age·income 열의 결측치를 각 열 평균 27.333…, 55000으로 채우는 전후 표. `01_preprocessing_feature_engineering.ipynb` 칸 6에서 사용 |
+| `01_preprocessing_feature_engineering/isolation_forest_random_split_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. IsolationForest(random_state=42)의 한 트리에서 100은 1번, 1·2·2.5·3은 3번 분할로 고립되는 예와 트리 100개 중 96개에서 100이 첫 분할에 고립되는 결과. `01_preprocessing_feature_engineering.ipynb` 칸 9에서 사용 |
+| `01_preprocessing_feature_engineering/label_encoder_classes_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. LabelEncoder의 classes_ 순서대로 상품명 여섯 개와 정수 라벨 0~5의 대응. `01_preprocessing_feature_engineering.ipynb` 칸 13에서 사용 |
+| `01_preprocessing_feature_engineering/one_hot_encoder_columns_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. OneHotEncoder가 상품 8개를 여섯 범주 열의 0·1 표로 바꾼 결과. `01_preprocessing_feature_engineering.ipynb` 칸 18에서 사용 |
+| `01_preprocessing_feature_engineering/standard_scaler_iris_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. 붓꽃 꽃받침 길이에서 평균은 0, 평균+표준편차는 1, 5.1 cm는 −0.900681로 바뀌는 표준화. `01_preprocessing_feature_engineering.ipynb` 칸 23에서 사용 |
+| `01_preprocessing_feature_engineering/minmax_scaler_iris_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. 붓꽃 꽃받침 길이에서 최솟값 4.3 cm는 0, 최댓값 7.9 cm는 1, 5.1 cm는 0.222222로 바뀌는 Min-Max 변환. `01_preprocessing_feature_engineering.ipynb` 칸 27에서 사용 |
+| `01_preprocessing_feature_engineering/robust_scaler_median_iqr_v1.png` | 교안용 제작 도식 | 외부 자료 없이 새로 그림. 10·12·14·100의 Q1 11.5, 중앙값 13, Q3 35.5, IQR 24 계산과 100→3.625 변환, 최댓값을 200으로 바꿀 때 평균·표준편차·중앙값·IQR 변화. `01_preprocessing_feature_engineering.ipynb` 칸 30에서 사용 |
 | `01_preprocessing_feature_engineering/output_01_preprocessing_feature_engineering_25_0_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1160줄에서 사용 |
 | `02_regression_overview_knn/output_02_regression_overview_knn_21_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1849줄에서 사용 |
 | `02_regression_overview_knn/output_02_regression_overview_knn_25_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `02_regression` 교안 1948줄에서 사용 |

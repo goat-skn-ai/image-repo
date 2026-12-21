@@ -1238,6 +1238,41 @@
       "bytes": 98295
     },
     {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/simple_imputer_mean_v1.png",
+      "sha256": "a0b7323b03d6d9f112dcb8a06f5d4190efeb5aa0edf55e3636b6b284fb835b26",
+      "bytes": 86386
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/isolation_forest_random_split_v1.png",
+      "sha256": "1fc66420233a0f7f1400973475729170186d463400063fb088cd436f739cfa66",
+      "bytes": 148000
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/label_encoder_classes_v1.png",
+      "sha256": "b0fb1d0fc96e138a03000b679e228937cd260edc66e3e8141de0655f61e9e957",
+      "bytes": 77694
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/one_hot_encoder_columns_v1.png",
+      "sha256": "ab1836b7a14936724cce4829bd61ae33753dde5e810d576e6b0bb4d2e6a502cd",
+      "bytes": 109178
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/standard_scaler_iris_v1.png",
+      "sha256": "0a7364f5598f67b57749622970c845861311e38753a7d0acb14a68bc9b694274",
+      "bytes": 106894
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/minmax_scaler_iris_v1.png",
+      "sha256": "e6901e3cb979bdce143f8263abe0784010dd70b1b519deb2b46d9dc27032b59b",
+      "bytes": 97551
+    },
+    {
+      "path": "05_machine_learning/02_regression/01_preprocessing_feature_engineering/robust_scaler_median_iqr_v1.png",
+      "sha256": "e181d27d1b0addd9b5beff375e1b2d3e5e651be474333d8363e67208b5b4f3e5",
+      "bytes": 216112
+    },
+    {
       "path": "05_machine_learning/02_regression/02_regression_overview_knn/r_squared_sse_sst_v1.png",
       "sha256": "5e906ddbeea21397d8fb2380d54c09b9feab934a69bfddda667392a1699f771c",
       "bytes": 130316
