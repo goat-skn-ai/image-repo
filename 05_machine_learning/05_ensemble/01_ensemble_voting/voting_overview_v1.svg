@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1672" height="941" viewBox="0 0 1672 941" font-family="Arial, Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif"><rect width="1672" height="941" fill="white"/>
+<text x="836" y="86" font-size="94" fill="#072767" font-weight="700" text-anchor="middle">Voting</text>
+<text x="836" y="144" font-size="37" fill="#182e52" font-weight="700" text-anchor="middle">서로 다른 모델의 예측을 투표나 평균으로 합치는 앙상블 기법</text>
+<rect x="28" y="169" width="1616" height="402" rx="13" stroke="#104eb5" stroke-width="2" fill="white"/>
+<rect x="53" y="267" width="234" height="208" rx="13" stroke="#104eb5" stroke-width="2" fill="#f5f8ff"/>
+<text x="170" y="313" font-size="29" fill="#104eb5" font-weight="800" text-anchor="middle">같은 학습 데이터</text>
+<rect x="91" y="335" width="158" height="113" rx="4" stroke="#657388" stroke-width="2" fill="white"/>
+<path d="M130.5 335v113" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M91 363h158" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M170.0 335v113" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M91 391h158" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M209.5 335v113" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M91 419h158" stroke="#a6b2c3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="111.0" cy="349" r="6.5" fill="#526173"/>
+<circle cx="111.0" cy="377" r="6.5" fill="#526173"/>
+<circle cx="111.0" cy="405" r="6.5" fill="#526173"/>
+<circle cx="111.0" cy="433" r="6.5" fill="#526173"/>
+<circle cx="150.5" cy="349" r="6.5" fill="#526173"/>
+<circle cx="150.5" cy="377" r="6.5" fill="#526173"/>
+<circle cx="150.5" cy="405" r="6.5" fill="#526173"/>
+<circle cx="150.5" cy="433" r="6.5" fill="#526173"/>
+<circle cx="190.0" cy="349" r="6.5" fill="#526173"/>
+<circle cx="190.0" cy="377" r="6.5" fill="#526173"/>
+<circle cx="190.0" cy="405" r="6.5" fill="#526173"/>
+<circle cx="190.0" cy="433" r="6.5" fill="#526173"/>
+<circle cx="229.5" cy="349" r="6.5" fill="#526173"/>
+<circle cx="229.5" cy="377" r="6.5" fill="#526173"/>
+<circle cx="229.5" cy="405" r="6.5" fill="#526173"/>
+<circle cx="229.5" cy="433" r="6.5" fill="#526173"/>
+<text x="545" y="218" font-size="28" fill="#27843d" font-weight="800" text-anchor="middle">서로 다른 모델 (분류 예시)</text>
+<text x="877" y="218" font-size="28" fill="#104eb5" font-weight="800" text-anchor="middle">각 모델의 예측</text>
+<path d="M287 371H330M330 371V292Q330 276 346 276H360M330 371V450Q330 466 346 466H360" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M350 276H370" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M368 267l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="388" y="238" width="314" height="76" rx="13" stroke="#27843d" stroke-width="2" fill="#f4faf5"/>
+<text x="587" y="287" font-size="30" fill="#172336" font-weight="700" text-anchor="middle">로지스틱 회귀</text>
+<path d="M712 276H762" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M760 267l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="782" y="242" width="190" height="68" rx="13" stroke="#104eb5" stroke-width="2" fill="#f4f8ff"/>
+<text x="877" y="286" font-size="29" fill="#104eb5" font-weight="700" text-anchor="middle">예측 A</text>
+<path d="M330 371H370" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M368 362l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="388" y="333" width="314" height="76" rx="13" stroke="#27843d" stroke-width="2" fill="#f4faf5"/>
+<text x="587" y="382" font-size="30" fill="#172336" font-weight="700" text-anchor="middle">KNN</text>
+<path d="M712 371H762" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M760 362l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="782" y="337" width="190" height="68" rx="13" stroke="#104eb5" stroke-width="2" fill="#f4f8ff"/>
+<text x="877" y="381" font-size="29" fill="#104eb5" font-weight="700" text-anchor="middle">예측 B</text>
+<path d="M350 466H370" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M368 457l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="388" y="428" width="314" height="76" rx="13" stroke="#27843d" stroke-width="2" fill="#f4faf5"/>
+<text x="587" y="477" font-size="30" fill="#172336" font-weight="700" text-anchor="middle">결정트리</text>
+<path d="M712 466H762" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M760 457l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="782" y="432" width="190" height="68" rx="13" stroke="#104eb5" stroke-width="2" fill="#f4f8ff"/>
+<text x="877" y="476" font-size="29" fill="#104eb5" font-weight="700" text-anchor="middle">예측 C</text>
+<path d="M413 253v46h62" stroke="#607b6e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M419 292C460 292 432 259 473 259" stroke="#27843d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="445" cy="371" r="27" fill="none" stroke="#55876d" stroke-dasharray="5 4" stroke-width="2"/>
+<circle cx="445" cy="371" r="5.5" fill="#072767"/>
+<circle cx="433" cy="360" r="5.5" fill="#27843d"/>
+<circle cx="460" cy="365" r="5.5" fill="#27843d"/>
+<circle cx="442" cy="388" r="5.5" fill="#27843d"/>
+<circle cx="476" cy="350" r="5.5" fill="#df7200"/>
+<circle cx="411" cy="387" r="5.5" fill="#df7200"/>
+<circle cx="474" cy="392" r="5.5" fill="#df7200"/>
+<path d="M420 484L445 448 470 484" stroke="#27843d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="420" cy="484" r="9" fill="#27843d"/>
+<circle cx="445" cy="448" r="9" fill="#27843d"/>
+<circle cx="470" cy="484" r="9" fill="#27843d"/>
+<path d="M973 276H995Q1010 276 1010 291V451Q1010 466 995 466H973" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M973 371H1038" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M1036 362l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="1056" y="266" width="182" height="210" rx="13" stroke="#592888" stroke-width="2" fill="#faf6fc"/>
+<text x="1147" y="323" font-size="36" fill="#592888" font-weight="800" text-anchor="middle">결합</text>
+<circle cx="1110" cy="385" r="12" fill="#592888"/>
+<path d="M1092.6 425.8v-6c0 -27.599999999999998 34.8 -27.599999999999998 34.8 0v6Z" stroke="#592888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#592888"/>
+<circle cx="1184" cy="385" r="12" fill="#592888"/>
+<path d="M1166.6 425.8v-6c0 -27.599999999999998 34.8 -27.599999999999998 34.8 0v6Z" stroke="#592888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#592888"/>
+<circle cx="1147" cy="380" r="16" fill="#592888"/>
+<path d="M1123.8 434.4v-6c0 -36.8 46.4 -36.8 46.4 0v6Z" stroke="#592888" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#592888"/>
+<path d="M1249 371H1336" stroke="#104eb5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M1334 362l14 9 -14 9Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<rect x="1355" y="266" width="240" height="210" rx="13" stroke="#df7200" stroke-width="2" fill="#fffbf3"/>
+<text x="1475" y="323" font-size="34" fill="#c66100" font-weight="800" text-anchor="middle">최종 예측</text>
+<circle cx="1475" cy="397" r="43" fill="#df7200"/>
+<circle cx="1475" cy="397" r="34" fill="#fffbf3"/>
+<circle cx="1475" cy="397" r="26" fill="#df7200"/>
+<circle cx="1475" cy="397" r="18" fill="#fffbf3"/>
+<circle cx="1475" cy="397" r="9" fill="#df7200"/>
+<path d="M1475 397l51 -51" stroke="white" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M1475 397l51 -51" stroke="#df7200" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<path d="M1511 362l3 -15 14 -13 -1 13 12 -1 -14 14Z" stroke="#df7200" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#df7200"/>
+<text x="606" y="548" font-size="28" fill="#592888" font-weight="800" text-anchor="middle">분류</text>
+<text x="782" y="548" font-size="28" fill="#172336" font-weight="600" text-anchor="middle">투표 또는 확률 평균</text>
+<path d="M961 525v25" stroke="#bcc6d4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="1033" y="548" font-size="28" fill="#592888" font-weight="800" text-anchor="middle">회귀</text>
+<text x="1180" y="548" font-size="28" fill="#172336" font-weight="600" text-anchor="middle">예측값 평균</text>
+<rect x="28" y="589" width="386" height="246" rx="13" stroke="#104eb5" stroke-width="2" fill="white"/>
+<circle cx="77" cy="636" r="31" fill="#104eb5"/>
+<text x="129" y="648" font-size="32" fill="#104eb5" font-weight="800" text-anchor="start">핵심 개념</text>
+<path d="M71 645C70 636 62 636 64 625C67 610 87 610 90 625C92 636 84 636 83 645ZM72 651H82M75 656H79" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="53" cy="686" r="4" fill="#172336"/>
+<text x="72" y="695" font-size="26" fill="#172336" font-weight="600" text-anchor="start">같은 데이터로 서로 다른</text>
+<text x="72" y="729" font-size="26" fill="#172336" font-weight="600" text-anchor="start">모델을 학습함</text>
+<circle cx="53" cy="762" r="4" fill="#172336"/>
+<text x="72" y="771" font-size="26" fill="#172336" font-weight="600" text-anchor="start">각 모델의 예측을 합침</text>
+<rect x="431" y="589" width="388" height="246" rx="13" stroke="#27843d" stroke-width="2" fill="white"/>
+<circle cx="480" cy="636" r="31" fill="#27843d"/>
+<text x="532" y="648" font-size="32" fill="#27843d" font-weight="800" text-anchor="start">장점</text>
+<path d="M461 633h7v18h-7ZM473 633q9 -9 9 -16q8 0 4 14h11q5 0 -2 19h-22Z" stroke="white" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<circle cx="456" cy="686" r="4" fill="#172336"/>
+<text x="475" y="695" font-size="26" fill="#172336" font-weight="600" text-anchor="start">한 모델의 실수를 다른</text>
+<text x="475" y="729" font-size="26" fill="#172336" font-weight="600" text-anchor="start">모델이 보완할 수 있음</text>
+<circle cx="456" cy="762" r="4" fill="#172336"/>
+<text x="475" y="771" font-size="26" fill="#172336" font-weight="600" text-anchor="start">예측이 더 안정될 수 있음</text>
+<rect x="836" y="589" width="411" height="246" rx="13" stroke="#df7200" stroke-width="2" fill="white"/>
+<circle cx="885" cy="636" r="31" fill="#df7200"/>
+<text x="937" y="648" font-size="32" fill="#df7200" font-weight="800" text-anchor="start">한계</text>
+<path d="M885 615l21 37h-42Z" stroke="white" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<text x="885" y="648" font-size="25" fill="#df7200" font-weight="800" text-anchor="middle">!</text>
+<circle cx="861" cy="686" r="4" fill="#172336"/>
+<text x="880" y="695" font-size="26" fill="#172336" font-weight="600" text-anchor="start">비슷한 모델만 모으면</text>
+<text x="880" y="729" font-size="26" fill="#172336" font-weight="600" text-anchor="start">효과가 작을 수 있음</text>
+<circle cx="861" cy="762" r="4" fill="#172336"/>
+<text x="880" y="771" font-size="26" fill="#172336" font-weight="600" text-anchor="start">성능이 낮은 모델을 섞으면</text>
+<text x="880" y="805" font-size="26" fill="#172336" font-weight="600" text-anchor="start">결과가 나빠질 수 있음</text>
+<rect x="1264" y="589" width="380" height="246" rx="13" stroke="#104eb5" stroke-width="2" fill="white"/>
+<circle cx="1313" cy="636" r="31" fill="#104eb5"/>
+<text x="1365" y="648" font-size="32" fill="#104eb5" font-weight="800" text-anchor="start">대표 예시</text>
+<path d="M1313.0 614.0 1318.5545706341638 627.3547894031567 1332.9721868421982 628.5106431181262 1321.9874840789892 637.9202105968433 1325.343490298142 651.9893568818738 1313.0 644.45 1300.656509701858 651.9893568818738 1304.0125159210108 637.9202105968433 1293.0278131578018 628.5106431181262 1307.4454293658362 627.3547894031567Z" stroke="white" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="white"/>
+<circle cx="1289" cy="686" r="4" fill="#172336"/>
+<text x="1308" y="695" font-size="27" fill="#172336" font-weight="600" text-anchor="start">VotingClassifier</text>
+<circle cx="1289" cy="743" r="4" fill="#172336"/>
+<text x="1308" y="752" font-size="27" fill="#172336" font-weight="600" text-anchor="start">VotingRegressor</text>
+<rect x="28" y="854" width="1616" height="70" rx="13" stroke="#5888da" stroke-width="2" fill="#eff5ff"/>
+<path d="M282.0 865.0 288.3480807247587 880.2626164607506 304.8253563910837 881.5835921350013 292.27141037598767 892.3373835392495 296.10684605501933 908.4164078649987 282.0 899.8 267.89315394498067 908.4164078649987 271.72858962401233 892.3373835392495 259.1746436089163 881.5835921350013 275.6519192752413 880.2626164607506Z" stroke="#104eb5" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#104eb5"/>
+<text x="356" y="901" font-size="33" fill="#072767" font-weight="800" text-anchor="middle">핵심</text>
+<text x="919" y="901" font-size="33" fill="#072767" font-weight="800" text-anchor="middle">같은 데이터로 학습한 서로 다른 모델의 예측을 투표나 평균으로 합친다.</text>
+</svg>
