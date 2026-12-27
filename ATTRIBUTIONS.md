@@ -335,3 +335,13 @@
 | 파일 | 구분 | 출처 또는 제작 기준 |
 |---|---|---|
 | `01_regression_based_recommendation/output_01_regression_based_recommendation_26_1_v1.png` | 노트북 출력 그림 | 수업 노트북의 저장된 실행 출력 그림. `10_recommendation_system` 교안 958줄에서 사용 |
+
+## 06_deep_learning/01_basics
+
+| 파일 | 구분 | 출처 또는 제작 기준 |
+|---|---|---|
+| `01_perceptron/step_function_v1.png` | 직접 제작 도식 | matplotlib으로 그림. z가 0 이하이면 0, 0보다 크면 1인 계단 함수. `01_perceptron.ipynb`에서 사용 |
+| `01_perceptron/neuron_structure_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/P9blGn+`의 그림과 바이트가 같음, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
+| `01_perceptron/linear_separability_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/uLz908+`의 그림과 바이트가 같음, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
+| `01_perceptron/xor_two_layer_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/Cea59r+`의 그림과 바이트가 같음, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
+| `01_perceptron/attachment_01_perceptron_f9805e97_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `f9805e97-3e7b-4fb4-b1db-34cfc42bed9e.png`)을 바이트 그대로 올림, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
