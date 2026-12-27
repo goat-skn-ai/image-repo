@@ -345,3 +345,9 @@
 | `01_perceptron/linear_separability_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/uLz908+`의 그림과 바이트가 같음, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
 | `01_perceptron/xor_two_layer_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/Cea59r+`의 그림과 바이트가 같음, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
 | `01_perceptron/attachment_01_perceptron_f9805e97_v1.png` | 기존 수업자료 그림 | 노트북 첨부 그림(첨부 이름 `f9805e97-3e7b-4fb4-b1db-34cfc42bed9e.png`)을 바이트 그대로 올림, 원출처 미확인. `01_perceptron.ipynb`에서 사용 |
+| `07_backpropagation/backpropagation_flow_v1.gif` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/4nYlr4+`의 그림과 바이트가 같음, 그림 안에 `machinelearningknowledge.ai` 표시가 있음. `07_backpropagation_condensed.ipynb`에서 사용 |
+| `08_optimizer/local_global_minimum_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://blog.kakaocdn.net/dn/b5qQXn/btrwZZbnLEh/33NmNUWcEOfr9Q7C2UOPOK/img.png`의 그림과 바이트가 같음, 원출처 미확인. `08_optimizer_condensed.ipynb`에서 사용 |
+| `08_optimizer/loss_surface_saddle_v1.png` | 기존 수업자료 그림 | 원래 노트북 주소 `https://wngaw.github.io/images/local_vs_global_minima.png`의 그림과 바이트가 같음, 원출처 미확인. `08_optimizer_condensed.ipynb`에서 사용 |
+| `08_optimizer/optimizer_path_contour_v1.gif` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/NWyaR6+`의 그림과 바이트가 같음, 출처는 `https://www.ruder.io/optimizing-gradient-descent/`의 그림 5. `08_optimizer_condensed.ipynb`에서 사용 |
+| `08_optimizer/optimizer_path_saddle_v1.gif` | 기존 수업자료 그림 | 원래 노트북 주소 `https://d.pr/i/hOcBKt+`의 그림과 바이트가 같음, 출처는 `https://www.ruder.io/optimizing-gradient-descent/`의 그림 6. `08_optimizer_condensed.ipynb`에서 사용 |
+| `08_optimizer/optimizer_relation_v1.png` | 직접 제작 도식 | matplotlib으로 그림. 기본 경사 하강법, Momentum, Adagrad, RMSProp, Adam의 관계. `08_optimizer_condensed.ipynb`에서 사용 |
